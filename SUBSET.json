@@ -15,6 +15,28 @@
   "name": "managed-ai-domain-products",
   "version": "1.17.0"
  },
+ "document_removed_passages": [
+  {
+   "begins": "(the whole section: every reference to code is to an omitted module)",
+   "file": "practices/continuous-journey-probing-and-cost-profiling.md",
+   "lines": 14,
+   "names": [
+    "products_journey_profiler"
+   ],
+   "section": "Structural journey-graph and compounding-cost profiler"
+  }
+ ],
+ "document_rewritten_sentences": [
+  {
+   "file": "practices/sensor-discovery-and-orthogonal-basis.md",
+   "new": "the shared `profiling.py sensor-discovery` engine, which this edition does not ship",
+   "old": "the shared `profiling.py sensor-discovery` engine"
+  }
+ ],
+ "edition_checks": {
+  "no_omitted_only_code_named_outside_readme": true,
+  "relative_markdown_links_resolve": true
+ },
  "files": {
   ".gitattributes": {
    "bytes": 109,
@@ -29,8 +51,8 @@
    "sha256": "98fdf544148f2d2108b71f5078c4baa2e134e9a77d12f265c652cc3c8ac745af"
   },
   "README.md": {
-   "bytes": 23700,
-   "sha256": "6d9ae45df1aa9d728aa7c5ddc0dc0909606c328109cb208a052fb98dffc95693"
+   "bytes": 23734,
+   "sha256": "8451779a79209bbbf9b3ec1039fcdd88ea5f6724022f7ef6e54c26e225100244"
   },
   "SUBSET.txt": {
    "bytes": 1822,
@@ -78,7 +100,7 @@
   },
   "catalogue.json": {
    "bytes": 7389,
-   "sha256": "82dfe99bcbf261ee61481b37fe4b4a807c7b1e7f97ec44d40f0165f1fe09e6a6"
+   "sha256": "0a5f1076a0e36307433fbb470a862c67ee733856da8747356caf19c639d6c03d"
   },
   "examples/capture-bundle/landing/SHA256SUMS": {
    "bytes": 240,
@@ -265,8 +287,8 @@
    "sha256": "1a6363bef826398652924f8b180e23b531886ff235576ad472a5bce0b205a518"
   },
   "practices/continuous-journey-probing-and-cost-profiling.md": {
-   "bytes": 3703,
-   "sha256": "102c189bcd8c87b3293596284ad26413ee67942fea51b47f52fb6ea420b810bc"
+   "bytes": 2303,
+   "sha256": "f9109c4cf1740454da053f64385e600d9a574955b5ebf83ed1dc20782b2aeec2"
   },
   "practices/freeze-sealed-reading-and-test.md": {
    "bytes": 1431,
@@ -293,8 +315,8 @@
    "sha256": "e20acf3636ccf554846c3effde2152a07749756ac1b07e6fdb70cac4a6626439"
   },
   "practices/sensor-discovery-and-orthogonal-basis.md": {
-   "bytes": 4571,
-   "sha256": "36c579b3f58de1df0e8bf6254fac10b3b68952fef658ac06e7edb694481c212f"
+   "bytes": 4605,
+   "sha256": "e5cba179a796f35dfdb8a612aebe03466310bd3ec9c201f1b758eb09bbd7c365"
   },
   "products_capture_fidelity.py": {
    "bytes": 31045,
@@ -426,7 +448,7 @@
   },
   "reference/full-domain/domain.reference.json": {
    "bytes": 124447,
-   "sha256": "32898519aea4e70272ce19daffa88a7a2a620bb0fdf96a0e16d0c97106de30b7"
+   "sha256": "9a5f526987fe81b40daac5a6cf8adc01eb81fc77c29b850f3be7a69b80657d3b"
   },
   "requirements.txt": {
    "bytes": 126,
@@ -1284,6 +1306,10 @@
   {
    "new": "These gates read captured markup or a published receipt",
    "old": "Nine gates read captured markup or a published receipt"
+  },
+  {
+   "new": "the shared `profiling.py sensor-discovery` engine, which this edition does not ship",
+   "old": "the shared `profiling.py sensor-discovery` engine"
   }
  ],
  "reference_descriptors": {
@@ -1292,7 +1318,7 @@
    "sha256": "4ff643ae7dcac75690ad5c8d50516d0e9c8e3a9c90ad6da80905decf80754a60"
   },
   "domain": {
-   "catalogue_digest_refreshed_to": "82dfe99bcbf261ee61481b37fe4b4a807c7b1e7f97ec44d40f0165f1fe09e6a6",
+   "catalogue_digest_refreshed_to": "0a5f1076a0e36307433fbb470a862c67ee733856da8747356caf19c639d6c03d",
    "full_package_sha256": "73ac27ac0e974ea5d901db7e93aa4696a6510d710f5af0c2d28f0e0983ae4673",
    "path": "reference/full-domain/domain.reference.json"
   },
@@ -1399,5 +1425,5 @@
   "tests/test_verification_replay.py"
  ],
  "sibling_imports": 0,
- "source_tree": "edac7412591c578cee814d8ee2fef66c8cb2c2e3"
+ "source_tree": "7324206bea3dfecb680ce9f5c245cbac6defebcd"
 }

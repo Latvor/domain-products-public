@@ -1,6 +1,6 @@
 # Recursive sensor discovery and orthogonal product basis
 
-Use this procedure when binding product surface qualification gates, route copy checks, and capture fidelity checks to automated semantic transducers through the shared `profiling.py sensor-discovery` engine (`products-sensor-binding/1`).
+Use this procedure when binding product surface qualification gates, route copy checks, and capture fidelity checks to automated semantic transducers through the shared `profiling.py sensor-discovery` engine, which this edition does not ship (`products-sensor-binding/1`).
 
 ## Orthogonal basis and collinearity guard
 

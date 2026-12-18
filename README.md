@@ -263,7 +263,7 @@ For automated multi-dimensional semantic transduction over product surfaces, cop
 qualification gates, follow [Recursive Sensor Discovery and Orthogonal Product Basis](practices/sensor-discovery-and-orthogonal-basis.md),
 the closed [`products-sensor-binding/1` schema](schemas/products-sensor-binding.json), and
 [`products_sensor_discovery_binding.py`](products_sensor_discovery_binding.py). Contracts bind to
-the shared `profiling.py sensor-discovery` engine (`plan-delta`, `nyquist-gate`, `harvest-collisions`,
+the shared `profiling.py sensor-discovery` engine, which this edition does not ship (`plan-delta`, `nyquist-gate`, `harvest-collisions`,
 `register-sensor`) while refusing collinearity-blind monolithic checklists (`> 10` dimensions per
 prompt), solo `flash_lite` attestation, middle truncation on artifacts exceeding `12,288` bytes,
 over-Nyquist `q > 4` quantization, and sensor banks missing an open `C_fidelity` residual channel.

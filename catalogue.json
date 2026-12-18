@@ -13,8 +13,8 @@
       "kind": "document",
       "summary": "Generalized practices for product direction, frozen builds, independent review, live promotion, landing journeys, and owned findings.",
       "exposure": "available",
-      "bytes": 23700,
-      "sha256": "6d9ae45df1aa9d728aa7c5ddc0dc0909606c328109cb208a052fb98dffc95693"
+      "bytes": 23734,
+      "sha256": "8451779a79209bbbf9b3ec1039fcdd88ea5f6724022f7ef6e54c26e225100244"
     },
     {
       "id": "products/practices/product-vision-and-direction.md",
@@ -123,8 +123,8 @@
       "kind": "procedure",
       "summary": "No-Middle-Truncation >12 KB chunking, Corollary 8.1 Nyquist q<=4 governance, flash Mechanism A floor, and Stage-3/5 recursive sensor-discovery binding to profiling.py sensor-discovery.",
       "exposure": "available",
-      "bytes": 4571,
-      "sha256": "36c579b3f58de1df0e8bf6254fac10b3b68952fef658ac06e7edb694481c212f"
+      "bytes": 4605,
+      "sha256": "e5cba179a796f35dfdb8a612aebe03466310bd3ec9c201f1b758eb09bbd7c365"
     },
     {
       "id": "products/schemas/products-sensor-binding.json",
@@ -143,8 +143,8 @@
       "kind": "procedure",
       "summary": "Four-stage graph-coupled Product probing loop, focused single-dimension lenses, compounding daily repeated-action cost profiling, and Compass branch-and-rejoin on cross-domain overlap.",
       "exposure": "available",
-      "bytes": 3703,
-      "sha256": "102c189bcd8c87b3293596284ad26413ee67942fea51b47f52fb6ea420b810bc"
+      "bytes": 2303,
+      "sha256": "f9109c4cf1740454da053f64385e600d9a574955b5ebf83ed1dc20782b2aeec2"
     },
     {
       "id": "products/schemas/products-journey-graph.json",
