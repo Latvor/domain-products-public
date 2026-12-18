@@ -1,0 +1,28 @@
+STANDALONE EDITION OF THE PRODUCTS PACKAGE
+
+This tree holds the modules and tests of the full package that import no sibling package, plus
+every non-code file except the tooling that builds this edition. It is built from the full package
+by build_subset.py, which is not shipped; the full package keeps its complete test suite.
+
+It is a library and a set of examples. It is not a mountable domain and is not offered for mounting:
+there is no domain.json and no bindings/binding.json, and the four binding ports are not
+implemented here. Full-domain usage is unavailable.
+
+Shipped: 68 Python files, 28 test modules.
+Omitted Python files: 76, of which 33 are test modules. SUBSET.json lists each omitted file with
+its reason and the sibling import modules it needs. The sibling packages are not published to an index.
+private_dependencies in SUBSET.json counts the omitted files per sibling import module and names
+the packages a sibling loads in turn, which no file here imports: coord_ecosystem loads managed_ai_node.
+
+Install and test:
+
+    python -m pip install ".[test]"
+    python -m pytest
+
+The full domain's descriptors are kept as inert reference copies in reference/full-domain/ (see NOTICE.txt there).
+catalogue.json lists the shipped content only, with the byte count and SHA-256 of each file as shipped.
+README.md is the full package's README with a first-read section, and with its mounting and
+sibling-package sections replaced. Other files that omitted code reads are shipped unchanged.
+
+Identity: SUBSET.json lists every other file with its size and SHA-256. The tree id of the exact bytes
+(regular files, mode 100644, no line-ending or attribute filter) is printed by build_subset.py --identify.

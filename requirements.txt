@@ -1,0 +1,2 @@
+# The edition needs no sibling package. The test runner, pinned (same pin as the test extra in pyproject.toml):
+pytest==9.2.0

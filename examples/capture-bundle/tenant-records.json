@@ -1,0 +1,23 @@
+[
+  {
+    "id": "product-latvor",
+    "kind": "products-living-product",
+    "active": true,
+    "relations": [],
+    "content": {
+      "format": "products-living-product/1",
+      "product_id": "latvor",
+      "display_name": "Latvor",
+      "aliases": [],
+      "status": "living",
+      "enabled_providers": [],
+      "evidence": [
+        {
+          "scope": "served-capture-export",
+          "occurrence": "landing capture-bundle.json",
+          "sha256": "561d55f3dc1eacddcb4aa3d6e9ac5392dd0b3f8a7bbc6d7eb0fff476d12dc581"
+        }
+      ]
+    }
+  }
+]

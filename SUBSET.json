@@ -1,0 +1,1262 @@
+{
+ "catalogue": {
+  "dropped_rows": [],
+  "full_package_sha256": "a1d0945dff0e49be99a2b8a1f961e4e8f2047fc4c1aad5eb7383af82c6fa6d7e",
+  "sources": 15
+ },
+ "dependencies": {
+  "python": ">=3.12",
+  "runtime": [],
+  "test": [
+   "pytest==9.2.0"
+  ]
+ },
+ "distribution": {
+  "name": "managed-ai-domain-products",
+  "version": "1.17.0"
+ },
+ "files": {
+  ".gitattributes": {
+   "bytes": 109,
+   "sha256": "9289492cb35434aad43edc6d72a40130278a03735aa3639fe7dc9b1728586c3a"
+  },
+  ".gitignore": {
+   "bytes": 170,
+   "sha256": "53d1010f03447b38c303adb5053813094dfeedd661d4f3d73c8c60876b8a900d"
+  },
+  "LICENSE": {
+   "bytes": 1069,
+   "sha256": "98fdf544148f2d2108b71f5078c4baa2e134e9a77d12f265c652cc3c8ac745af"
+  },
+  "README.md": {
+   "bytes": 41115,
+   "sha256": "f6491420a69ad0798d57e9894118e2a0ae0c6dc23bea6c9bae711901c1cf18cb"
+  },
+  "SUBSET.txt": {
+   "bytes": 1712,
+   "sha256": "92ecc84f2a17432c2b67ec6525002a96687d8658a81bec072a94c5843875269e"
+  },
+  "bindings/__init__.py": {
+   "bytes": 413,
+   "sha256": "f448b80a27f364d82f1e537e97612eac75fea2faa07376a9082a244a0c41ea51"
+  },
+  "bindings/conformance/fixtures/observation-a.json": {
+   "bytes": 855,
+   "sha256": "94787c291a7a97ecc92a181af0d51a9e183fcc7e07e67e175cf97f7c168e7521"
+  },
+  "bindings/conformance/fixtures/observation-b.json": {
+   "bytes": 854,
+   "sha256": "777d9aac068d586b9b1cecb3f205f2727e5e204ba95f440ebf8ed1fee7f11aca"
+  },
+  "bindings/conformance/test_products_handoff_adapter.py": {
+   "bytes": 46570,
+   "sha256": "7f9998fd36b881f2e4b444af8ecc73ce2cb0031278c75d341ff0fe550b9a1ce9"
+  },
+  "bindings/conformance/test_products_self_improvement_loop.py": {
+   "bytes": 33681,
+   "sha256": "4664a486d52cec0abed589beae386b01962c8e37bf8e3c73798c8f1079b1e517"
+  },
+  "bindings/handoff_adapter.py": {
+   "bytes": 47476,
+   "sha256": "625304e54e0736eb518e228263a489ffade282f75e981aad0522c385fed0618b"
+  },
+  "bindings/self_improvement_loop.py": {
+   "bytes": 49617,
+   "sha256": "f5c9067c954f28dbc3a5e5aaddf20d6309d4e192dfb07708c1fb82b7a66dda44"
+  },
+  "capability-coverage.json": {
+   "bytes": 1092,
+   "sha256": "83e2d83298e65effdf76ec8f1e9434cf8e3140dd8dd69587a1a367dd3fc2e831"
+  },
+  "capture/__init__.py": {
+   "bytes": 341,
+   "sha256": "739c2b9cf61940ed66de87d661685ac171ce1875eed187ec58769e9ecaf029b2"
+  },
+  "capture/geometry.py": {
+   "bytes": 3475,
+   "sha256": "22919ce34098fa10bc2a0fc98944e8b9db887ffa4d7426a2e09eb40de2645a49"
+  },
+  "catalogue.json": {
+   "bytes": 7962,
+   "sha256": "1d9ff40457204b49cc174359346b8433837480a8513fbcc804ffc58d94c2804d"
+  },
+  "examples/capture-bundle/landing/SHA256SUMS": {
+   "bytes": 240,
+   "sha256": "9e1fa6bf48f2dd531b105d6946252fba23a90394605ca0688cd0c9f2b2dc6ed7"
+  },
+  "examples/capture-bundle/landing/capture-bundle.json": {
+   "bytes": 55019,
+   "sha256": "561d55f3dc1eacddcb4aa3d6e9ac5392dd0b3f8a7bbc6d7eb0fff476d12dc581"
+  },
+  "examples/capture-bundle/landing/guide.json": {
+   "bytes": 15721,
+   "sha256": "b50e60fd247c5ece22eafa958cb8aff6c6d3e08c093a0c019fd9c40db9bcb11b"
+  },
+  "examples/capture-bundle/landing/world.json": {
+   "bytes": 36189,
+   "sha256": "454fcd3ffe80203f06a089786d21339f5a5700ec47cbc00fc835f322e6b41837"
+  },
+  "examples/capture-bundle/product/SHA256SUMS": {
+   "bytes": 154,
+   "sha256": "82543a1fd79847b57c0e2ad5b63f50be367e6b8824e816e9238edf4d38b7d988"
+  },
+  "examples/capture-bundle/product/guide.json": {
+   "bytes": 15721,
+   "sha256": "b50e60fd247c5ece22eafa958cb8aff6c6d3e08c093a0c019fd9c40db9bcb11b"
+  },
+  "examples/capture-bundle/product/world.json": {
+   "bytes": 36189,
+   "sha256": "454fcd3ffe80203f06a089786d21339f5a5700ec47cbc00fc835f322e6b41837"
+  },
+  "examples/capture-bundle/tenant-records.json": {
+   "bytes": 562,
+   "sha256": "4e7e7abcd7d73ba40c18788b7c6039884fac559770a49db8bcab29673e64718d"
+  },
+  "examples/capture-bundle/tour-session-observations.json": {
+   "bytes": 245,
+   "sha256": "315d0fb352dd061fe27603add0f6dd6493c9829922f4d3a4ca4ec9e79df164f6"
+  },
+  "examples/capture-bundle/tour-session.json": {
+   "bytes": 2192,
+   "sha256": "c67b7ba218ffc98244164569bdf1f1557ed7c140789200b876b855693aced5e9"
+  },
+  "examples/copy-trial-session.html": {
+   "bytes": 14862,
+   "sha256": "461525725587fe67fc7763e39b81d589f8b82e25070169f72fa838b9a424dcf1"
+  },
+  "examples/first-visitor-reading-sheet.html": {
+   "bytes": 11774,
+   "sha256": "3bbcb1337e74befa0b90239480c79f3d93a3ec89caa190f079ebee13399d1005"
+  },
+  "examples/landing-competence/claim-comprehension-trial.json": {
+   "bytes": 5034,
+   "sha256": "eee81fb34a3b72beae73ad9e53812211ef7752884ec26c0644b8e395363fa540"
+  },
+  "examples/landing-competence/conversion-register-a.json": {
+   "bytes": 2172,
+   "sha256": "9c275086b809e354bd0f0bd13aeee1c3f7db8f3291b47efe2d54b5c0a789735d"
+  },
+  "examples/landing-competence/conversion-register-b.json": {
+   "bytes": 2275,
+   "sha256": "c93b8694647b14dddac4dede9edb6a433627a40684609ed6fb20718eb0f84a2c"
+  },
+  "examples/landing-competence/first-result-exercise.json": {
+   "bytes": 1412,
+   "sha256": "4eecc65beb099459506981ee51535a6b8682bdcbbf95b84dd5c13c71449e9ceb"
+  },
+  "examples/landing-competence/first-result-trial.json": {
+   "bytes": 1393,
+   "sha256": "eda59a3015f05961811e98f7105dd9135467529d63e8a4a2dbe05d148518c698"
+  },
+  "examples/landing-competence/objective-affordance-apex.html": {
+   "bytes": 943,
+   "sha256": "d2e1577a4909cb680515d4f52930b06965e91788f48e32e7bcdf9f0e9e8ac6f2"
+  },
+  "examples/landing-competence/objective-handoff-trial.json": {
+   "bytes": 3929,
+   "sha256": "4dcbc999b690d6c85f0f719a87a3ef1dd53ffba62296fcf99e04d2a256ddc659"
+  },
+  "examples/placement-trial/obligations.json": {
+   "bytes": 8572,
+   "sha256": "b656cc226fc943b6f18b3c889c9a3e3fb71f813a005213a8e30ad30d6532f17b"
+  },
+  "examples/product-capture/capture-observations.json": {
+   "bytes": 995,
+   "sha256": "9b2464d8aa75df247baa50124ac802e2b8f3a3477e42c24f9baf640f0aa48854"
+  },
+  "examples/product-capture/design-metric-registry.json": {
+   "bytes": 1195,
+   "sha256": "bed9b4f7cdfb73154ba537e4d69762ee1d2a48b616a528a8576c9b895b1b167d"
+  },
+  "examples/product-capture/guided-tour.json": {
+   "bytes": 854,
+   "sha256": "fff46361cfa9e13474f8f7b3eedf5e0c93379280f8c9e38bf22e1601ad259249"
+  },
+  "examples/product-capture/manifest.json": {
+   "bytes": 2623,
+   "sha256": "d802049da159cfc33fe077336eb985843c6334290543aaca4acc533435a8fc72"
+  },
+  "examples/product-capture/metric-observations.json": {
+   "bytes": 125,
+   "sha256": "37af93edd33b3600cd726c3741e85b68b13709cbcb27d651f347ee8b06207e42"
+  },
+  "examples/product-capture/scenes/capture-information-graph.json": {
+   "bytes": 1676,
+   "sha256": "5414f29b3bb548681633996f50022aaea5fe43066d25f40710b36ce84bc12bf2"
+  },
+  "examples/product-capture/scenes/capture-job-graph.json": {
+   "bytes": 1111,
+   "sha256": "41c93ba9eda60cef14998f75f53d3dbb2dda45d2db0a1f8cb3aa4bc446dd06e9"
+  },
+  "examples/product-capture/scenes/public-landing-hero.json": {
+   "bytes": 1603,
+   "sha256": "d497ad6978e7050852dd90ad1d065be9db6a034f69dc455af3b6270b7236febb"
+  },
+  "examples/product-capture/scenes/public-product-tour.json": {
+   "bytes": 1145,
+   "sha256": "307e24276ebcda343d675e987f5a564d665fbaf2f486183e3704b7c156c3efe8"
+  },
+  "examples/product-capture/tenant-records.json": {
+   "bytes": 584,
+   "sha256": "da098804628406cf035cdcda2a75aa53dd32bc63a17bca17d325c90ccf9a87c5"
+  },
+  "examples/product-capture/tour-session-observations.json": {
+   "bytes": 237,
+   "sha256": "8126b1a17106dc4e645ea7819637cbb22ac03723b45d16df5460bd32110590b3"
+  },
+  "examples/product-capture/tour-session.json": {
+   "bytes": 2386,
+   "sha256": "21229999b740b5681ebe8ff29a507c08113b68127299036f9989be97fe11fb00"
+  },
+  "examples/product-identity/custody/brand/favicon.svg": {
+   "bytes": 562,
+   "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+  },
+  "examples/product-identity/custody/brand/mark.svg": {
+   "bytes": 469,
+   "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+  },
+  "examples/product-identity/custody/copy/business.json": {
+   "bytes": 1352,
+   "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643"
+  },
+  "examples/product-identity/custody/copy/code-1.json": {
+   "bytes": 1393,
+   "sha256": "c1728ba2aa5889eea92be8221dc24117fa46497bb91e4d0e6c827f55d57208fb"
+  },
+  "examples/product-identity/custody/copy/code-2.json": {
+   "bytes": 3061,
+   "sha256": "1c24afb75410dd8cb76208619e6bacc02afc6190b605bf3d5131d40a23d1c0a7"
+  },
+  "examples/product-identity/custody/copy/domains.json": {
+   "bytes": 229,
+   "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198"
+  },
+  "examples/product-identity/custody/copy/home.json": {
+   "bytes": 387,
+   "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d"
+  },
+  "examples/product-identity/fixtures.json": {
+   "bytes": 42625,
+   "sha256": "6f9b9ed3d691fc72656ca67c735da5d6f2ee1fa1b8d65122854dd9370b3df285"
+  },
+  "examples/product-identity/rivetrun-edition-1.json": {
+   "bytes": 9274,
+   "sha256": "5c8f1d3799f64e505b2e987b714865cdcebb5e66ceb8dde041a820a28a3c14f5"
+  },
+  "examples/product-identity/rivetrun-edition-2.json": {
+   "bytes": 16068,
+   "sha256": "5c48ac6904a8ed93faba06a49c523be3eda32a322f294be9df9720327ceafea8"
+  },
+  "examples/product-identity/rivetrun-publication-1.json": {
+   "bytes": 562,
+   "sha256": "25827821059e8daa56b39a6936d0ce94da450729ddddd7d04f03a3e725267c8b"
+  },
+  "examples/product-identity/rivetrun-publication-2.json": {
+   "bytes": 697,
+   "sha256": "d448538a42203404bab520f447d78d6016d438213f2f3fc73817da56128f2515"
+  },
+  "examples/product-identity/rivetrun-served-20261201.json": {
+   "bytes": 4002,
+   "sha256": "1c024156d11505db0be31e85d2d167a4e0e23ac727952ffd0aa49384363b904d"
+  },
+  "journey_resume_motif.py": {
+   "bytes": 21887,
+   "sha256": "1a6363bef826398652924f8b180e23b531886ff235576ad472a5bce0b205a518"
+  },
+  "practices/continuous-journey-probing-and-cost-profiling.md": {
+   "bytes": 3703,
+   "sha256": "102c189bcd8c87b3293596284ad26413ee67942fea51b47f52fb6ea420b810bc"
+  },
+  "practices/freeze-sealed-reading-and-test.md": {
+   "bytes": 1431,
+   "sha256": "94dc95f46fdac81e23e39a9c1f85b77151ec072fa947a39f7c29e435c1976540"
+  },
+  "practices/gaps-and-findings-with-owners.md": {
+   "bytes": 1152,
+   "sha256": "8d72962b8425c43996b7ca2a17861cb463327a667c8d867769f4b0f7a3aa57ae"
+  },
+  "practices/landing-story-and-user-journey.md": {
+   "bytes": 2952,
+   "sha256": "7b5cef5d1badad0f7e39361f6efe5e070a3a76abf6a5cf56c4f8cafc8f398890"
+  },
+  "practices/merge-to-live.md": {
+   "bytes": 1213,
+   "sha256": "f3f5c93e13634a59ba22205cf650c67d750c41b539194b1cba116d0e2e441b6f"
+  },
+  "practices/product-builds-and-rounds.md": {
+   "bytes": 1297,
+   "sha256": "9dd05c210aed7c20206989887504a1ca24b76d582a2c36eb874e3ec71a3d607d"
+  },
+  "practices/product-vision-and-direction.md": {
+   "bytes": 1276,
+   "sha256": "e20acf3636ccf554846c3effde2152a07749756ac1b07e6fdb70cac4a6626439"
+  },
+  "practices/sensor-discovery-and-orthogonal-basis.md": {
+   "bytes": 4571,
+   "sha256": "36c579b3f58de1df0e8bf6254fac10b3b68952fef658ac06e7edb694481c212f"
+  },
+  "products_capture_fidelity.py": {
+   "bytes": 31045,
+   "sha256": "5cab17327e29db4cc93010bde8379d538d8f70c5fbd7e489e360935858e980e9"
+  },
+  "products_claim_gate.py": {
+   "bytes": 20323,
+   "sha256": "da8506d355bd0feca59e9b647ea6209c17ef74317cdbe4e3b584f2e14f77782d"
+  },
+  "products_claim_wording.py": {
+   "bytes": 1439,
+   "sha256": "0c0f4aa5a3ec811af286011318a7b3ee3149a8fc52bd234cfccf8dfa1cef00e6"
+  },
+  "products_copy_trial.py": {
+   "bytes": 26477,
+   "sha256": "b7c99653648b3da06c878826d99f8cc4555ca9eb8754a0b32a58592445d3856f"
+  },
+  "products_copy_trial_session.py": {
+   "bytes": 15411,
+   "sha256": "a3125892301fe86bc8f584cb6d15f78a0e0b206fa38d3a6899c7301e697d0afc"
+  },
+  "products_delivery_fields.py": {
+   "bytes": 4586,
+   "sha256": "dd6989cb1e4a987c7b446ec031ae0d565aedb0b21bdb9d3cd3b97e5caf1c85ea"
+  },
+  "products_delivery_measure.py": {
+   "bytes": 9176,
+   "sha256": "37c48bc91815c2a51abc61223fb67248cf668b26d52623b726dd03a717bab8cb"
+  },
+  "products_delivery_moment.py": {
+   "bytes": 3478,
+   "sha256": "2d8042902d7f64b08626f7569b3a73ea690dfcbd8fa4b60086870412963adc19"
+  },
+  "products_design_metrics.py": {
+   "bytes": 13203,
+   "sha256": "961f64f9211001fbd0031568ee94a48dfae2655acd407fc98db97457e32eb457"
+  },
+  "products_first_result.py": {
+   "bytes": 14040,
+   "sha256": "01cec37c54c3ab2ef1938b65e6c6c81c43824d216214246a992ef367f2c0411b"
+  },
+  "products_first_visitor_reading.py": {
+   "bytes": 26060,
+   "sha256": "9549fd86dd9c6eed273b1afc006ecf463197a185ea98de0a0184414941d98acd"
+  },
+  "products_goal_affordance.py": {
+   "bytes": 20241,
+   "sha256": "a8092d10dc991a195adee185374bc4336742e3d3d5ace2b6c87224cd01dc34b9"
+  },
+  "products_guided_tour.py": {
+   "bytes": 27886,
+   "sha256": "f5cc54a867a49bab103d9b47bd578772f1935cb05695c433ddf7b53a57b122fa"
+  },
+  "products_page_reading.py": {
+   "bytes": 11606,
+   "sha256": "635cd65d9f0e2004bdbe6ff178db705ae96d4364c1864c450f1621cd5c2c8313"
+  },
+  "products_policy_ux_copy.py": {
+   "bytes": 2847,
+   "sha256": "c945e7e8ee8f41582c8fc7938a3d78a8f95bb6914d16bd289c3fb308cdd8f08a"
+  },
+  "products_policy_ux_fixtures.py": {
+   "bytes": 3957,
+   "sha256": "ddca98bb5f99368cab002e7aebdd0d2b45a6ef5a89bc67fd13569111b634fac6"
+  },
+  "products_policy_ux_gate.py": {
+   "bytes": 7740,
+   "sha256": "e7151567184572ca316dfe5b6cecf12bc091492a6215b2928d50c65251d324ed"
+  },
+  "products_policy_ux_reading.py": {
+   "bytes": 6835,
+   "sha256": "1170e8b1e13a9eca9c3791a3af1a928c7232c5769b9da7c35327a29e477e7363"
+  },
+  "products_pricing_gate.py": {
+   "bytes": 11317,
+   "sha256": "c3dd6e6a4c6736f59a3df9e9e3e17918e5ead17072255f89eabcdb5a1a096e3a"
+  },
+  "products_receipt_gate.py": {
+   "bytes": 12550,
+   "sha256": "37503d4fd583e90d5c8c105fb0bc977e19fbf35f107e1d40b5ecef3acf35804b"
+  },
+  "products_sensor_discovery_binding.py": {
+   "bytes": 20404,
+   "sha256": "a4c5367e85d16210dbed2df90e0894e6a65b5c81c34bbec3511fa7bedc613f7e"
+  },
+  "products_settings_copy_gate.py": {
+   "bytes": 20049,
+   "sha256": "897040caa3c5bd6323383bd4b6f394ef1297a9f118461f6d05ca3d819d1bb89e"
+  },
+  "products_signed_out_gate.py": {
+   "bytes": 26665,
+   "sha256": "36b8094b63df865045f87e5294d33618ff7ec2bc7458aa6415950ad5dfffa9e1"
+  },
+  "products_surface_oracle.py": {
+   "bytes": 26832,
+   "sha256": "9680f388328716574df2e44cb95a6499d50d8bd075685138f38143c63f5e5a7e"
+  },
+  "products_tenant_context.py": {
+   "bytes": 20124,
+   "sha256": "495cf96a4b4650a988c545bd922718c816e1697cb094598721acfb3040ff4afe"
+  },
+  "products_training_gate.py": {
+   "bytes": 8201,
+   "sha256": "861c2d9c674aa4c37a86deafab1742b6b9f96ee8db5840da5a626a48d2e6933a"
+  },
+  "products_ux_surface_sensors.py": {
+   "bytes": 20834,
+   "sha256": "1d85c0af5c852a44d902e45a2114cd6759216c158a73cffd2856fcdf9e1274eb"
+  },
+  "products_wire.py": {
+   "bytes": 2653,
+   "sha256": "3c8ab11f97813616310563ce8a443ce01c585d9b319a6ac11b7eeb2484864c47"
+  },
+  "products_workshop_gate.py": {
+   "bytes": 11150,
+   "sha256": "1fd32ae23429a636a9af32616937ef7c9fee834ea78b5d3978215b153af67d3e"
+  },
+  "pyproject.toml": {
+   "bytes": 1734,
+   "sha256": "26811ebba9cf7e852905bf67e2545e93d749841ccd1a66d653fc73c94648666d"
+  },
+  "reference/full-domain/NOTICE.txt": {
+   "bytes": 822,
+   "sha256": "5c1778fb5e01f76629e1cbb34b0090acee30203ae83e17ec125cc0ce881b11f8"
+  },
+  "reference/full-domain/binding.reference.json": {
+   "bytes": 1292,
+   "sha256": "4ff643ae7dcac75690ad5c8d50516d0e9c8e3a9c90ad6da80905decf80754a60"
+  },
+  "reference/full-domain/domain.reference.json": {
+   "bytes": 124447,
+   "sha256": "5f9c6865d09849ea3f7421767321dc4d6bb6e3732d6d4975259019a1486328e2"
+  },
+  "requirements.txt": {
+   "bytes": 126,
+   "sha256": "1d7360d6bb9b1ca6e2286d4ea63b4c38388f47b450b4acc5b3ba2574d34b7cd6"
+  },
+  "schemas/capability-release-input.json": {
+   "bytes": 8821,
+   "sha256": "fd30bda45d53bb3f8a6e0cf6652f13e9b8703d5859cdc33396df120b5b8cf736"
+  },
+  "schemas/capability-release-unit.json": {
+   "bytes": 8707,
+   "sha256": "d4f9bfc91d8497b5a5ece65975b10ae6e06fc5511442799fff90619e043cacdb"
+  },
+  "schemas/products-journey-graph.json": {
+   "bytes": 15036,
+   "sha256": "b7e1e15cbbf9a9e877a627037ec4f32fceea727b84d0373dfdd8770a3bdca267"
+  },
+  "schemas/products-sensor-binding.json": {
+   "bytes": 3776,
+   "sha256": "1abd7932ff901e9ac30391df7722cdd9874be052db8d31bc457a50e95a8cd0ab"
+  },
+  "semantic-baseline.json": {
+   "bytes": 18760,
+   "sha256": "540f3c716e4ae92e504c4cf1e0915800b7ec635336b0981725ca794872cff31d"
+  },
+  "semantic-profile.json": {
+   "bytes": 6371,
+   "sha256": "dd07d4ea2960c287c983c9425ad494a13a477dadd1b761fae0cceb0efbdd5f1d"
+  },
+  "stats.py": {
+   "bytes": 6448,
+   "sha256": "65ab7e0908087d64138ebffe31cf8325f791e8f0fecaf8e187cbb3aaa6750e73"
+  },
+  "tests/fixtures/auth_hop_trace/a13_mutations.json": {
+   "bytes": 6627,
+   "sha256": "059f07b1f66e470d90e13de38488c1400ceef8adcf6faa09a261f8b88efdf8d4"
+  },
+  "tests/fixtures/auth_hop_trace/clean_corpus_120.json": {
+   "bytes": 218396,
+   "sha256": "c0a44bf89bf6cd286f5b0e4cd81876e238daed5f91478959adb663436c9aceb7"
+  },
+  "tests/product_capture_fixture.py": {
+   "bytes": 3771,
+   "sha256": "93de915416c47f76b74c6e137c9dbcf6c134bbf82183c1ef892130b9f20541d8"
+  },
+  "tests/synthetic_fixture_data.py": {
+   "bytes": 954,
+   "sha256": "4288a48723328fd742fab39154aeed4f354fa344dd3308339ab0c215065d0c78"
+  },
+  "tests/test_contract_products_decision_envelope.py": {
+   "bytes": 1366,
+   "sha256": "975b50c38c26ad10e45a3908c25375f6986d701f32e15cb9acadd27f4f36cc7f"
+  },
+  "tests/test_journey_resume_motif.py": {
+   "bytes": 22403,
+   "sha256": "a9723235578551a62838c3f09c2f04e63b47b2be4dadb8a03be2d936963699be"
+  },
+  "tests/test_lunar_mark_reproduction.py": {
+   "bytes": 20460,
+   "sha256": "9d8026e88993828402b2c6a0136dd9efea620f1b6e07e1e7b72fc10477f3e85b"
+  },
+  "tests/test_products_capture_fidelity.py": {
+   "bytes": 14474,
+   "sha256": "0d3f7fe7667703a7fe1cf3f3ace18030fad05b64a8d004ba8f490bcdf35d0035"
+  },
+  "tests/test_products_claim_gate.py": {
+   "bytes": 14135,
+   "sha256": "e5cfb8c6a41d78ec369ed7bdd0d247ed45c5dab2ee54826be0c3f0acfbecca06"
+  },
+  "tests/test_products_copy_trial.py": {
+   "bytes": 24335,
+   "sha256": "304a46cc417d76e9e0bef576aa882d0e24005cd480de882f0983b415479dfbfb"
+  },
+  "tests/test_products_copy_trial_session.py": {
+   "bytes": 11463,
+   "sha256": "2de2a5ffb4fa8993dc16bbdabe92a11a524625d51d4b99ee25072e1e644acd6d"
+  },
+  "tests/test_products_design_metrics.py": {
+   "bytes": 7831,
+   "sha256": "dd549c45afa8b8473e549b420a76ce7884af3d0fa60a91648eef5969f66a60f7"
+  },
+  "tests/test_products_first_result.py": {
+   "bytes": 7505,
+   "sha256": "cb550d00e7532343830c638bd56ca635d58b9e87d69f8a8254873beedb1b81f4"
+  },
+  "tests/test_products_first_visitor_reading.py": {
+   "bytes": 20730,
+   "sha256": "0a91308a696dfd471fd0e5cc7377b89d0a5d9f068a1ce46263d519c5a452c6c5"
+  },
+  "tests/test_products_goal_affordance.py": {
+   "bytes": 10032,
+   "sha256": "1c55aa7c509e00a08630d6f5b6f07a603fa25390578d0ca61fdaed236d04d769"
+  },
+  "tests/test_products_guided_tour.py": {
+   "bytes": 13280,
+   "sha256": "8db661675c2b63fbf990dbd93e2eeacb4e418c2532b007ffecf248bcd7ce605f"
+  },
+  "tests/test_products_optional_text.py": {
+   "bytes": 1444,
+   "sha256": "f3065b0adf0c4052cabe08151ab2c2b29b6e99b1c625b7193863f81fb731222a"
+  },
+  "tests/test_products_policy_ux_gate.py": {
+   "bytes": 19661,
+   "sha256": "687454826ea9ee3cf33f6ebd25705715c3326219ca41280122e1278ff1a6d075"
+  },
+  "tests/test_products_port_boundaries.py": {
+   "bytes": 11156,
+   "sha256": "3dab4e81387a2aff264a85fcd1bf51e6512c812065df93ca19f379492c092273"
+  },
+  "tests/test_products_pricing_gate.py": {
+   "bytes": 9657,
+   "sha256": "26d7fb3432b0df167f47476af59365def95814b8abfe2eb0b0017985c1f5785a"
+  },
+  "tests/test_products_receipt_gate.py": {
+   "bytes": 11086,
+   "sha256": "d127605c2713e29867914f03dfc41bfaf3a744fe44927afdcb37cf76d89fbf11"
+  },
+  "tests/test_products_sensor_discovery_binding.py": {
+   "bytes": 13602,
+   "sha256": "790e16751ac8f5bc4eb2e3905282613659e4e7fc76bc0d103aa1d8b9cfcf640f"
+  },
+  "tests/test_products_settings_copy_gate.py": {
+   "bytes": 11036,
+   "sha256": "d8b3add1c5f934616ad3617b12a2c0d0788ac37097a3ce4604b6876060f0cd84"
+  },
+  "tests/test_products_signed_out_gate.py": {
+   "bytes": 26303,
+   "sha256": "cd35ac29afd60343524b306d8b9f33bd17214833f432631bdd20bc343570474f"
+  },
+  "tests/test_products_stats.py": {
+   "bytes": 3287,
+   "sha256": "e6c031fe3f0a3386a6eef62a180bb2d9a9cbf310593ec95fccd9d269d330b9e5"
+  },
+  "tests/test_products_training_gate.py": {
+   "bytes": 16719,
+   "sha256": "03dfb501906498459de28f3b4c0e751797c87c0b2fdfacf8ed1ed4b91b073ee4"
+  },
+  "tests/test_products_ux_surface_sensors.py": {
+   "bytes": 9643,
+   "sha256": "05b33c08b897be352dd20a415cf3145d07634508e29b70b1593d7cc1117d309a"
+  },
+  "tests/test_products_wire.py": {
+   "bytes": 3476,
+   "sha256": "cd5c825339768eb033f91f63d4b9fc382bec486117a1a2f3185d5586f69d8061"
+  },
+  "tests/test_products_workshop_gate.py": {
+   "bytes": 7464,
+   "sha256": "d2bb505ff8ff175c0b1651daebd45c72489632b48befd6412cdc62f34465d6d2"
+  },
+  "tests/test_verification_replay.py": {
+   "bytes": 22949,
+   "sha256": "d080277d230204764468818b03d44f298023e84f20e793ef958fc5b70e34eb5b"
+  },
+  "tests/verification_replay.py": {
+   "bytes": 21758,
+   "sha256": "b401901ab8374ce921ae20340ee22dcaccf2ed91b2c18a042e6fbbac0415dde4"
+  },
+  "tests/windrow_tenant.py": {
+   "bytes": 8247,
+   "sha256": "067b465b89ec0b8707f7505aed8d51643e607b23a419c5e9fcde78044d33df1d"
+  },
+  "workflow_records.json": {
+   "bytes": 28182,
+   "sha256": "7c807a1de1d70d0f33951f52dd12c928b5e2d263ea62e0dc0aa3bfe3bbc753d3"
+  }
+ },
+ "format": "products-subset/2",
+ "full_domain_usage": "unavailable",
+ "generated": [
+  "SUBSET.json",
+  "SUBSET.txt",
+  "pyproject.toml",
+  "reference/full-domain/NOTICE.txt",
+  "requirements.txt"
+ ],
+ "license": "MIT",
+ "mountable": false,
+ "omitted": {
+  "bindings/_common.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/accrual_ledger_bridge.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/binding.json": {
+   "reason": "active domain descriptor, not shipped: the edition is not a mountable domain",
+   "reference_copy": "reference/full-domain/binding.reference.json"
+  },
+  "bindings/conformance/test_products_binding_conformance.py": {
+   "declared_tests": 15,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/conformance/test_products_motif_accrual_bridge.py": {
+   "declared_tests": 3,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/evidence.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/intake.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/propose.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/publish.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "bindings/resume_drift_accrual_adapter.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "build_subset.py": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "domain.json": {
+   "reason": "active domain descriptor, not shipped: the edition is not a mountable domain",
+   "reference_copy": "reference/full-domain/domain.reference.json"
+  },
+  "examples/landing-competence/products_depth_contract_probe.py": {
+   "reason": "not part of the sibling-free set"
+  },
+  "products_auth_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_auth_observation.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_brand_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_bundle_guide.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_canvas_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capability_coverage.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capability_release.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capability_release_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capture_bundle.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capture_export.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_capture_qualification.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_delivery_evidence.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_delivery_wins.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_frontier_goals.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_identity.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_journey_growth_bounds.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_journey_producer.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_journey_profiler.py": {
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_mounted_discovery.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_observer.py": {
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_positioning_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_proof.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_release_inputs.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_research_transposition.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_source_evidence.py": {
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_surface_gate.py": {
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "products_workflow_validation.py": {
+   "needs": [
+    "coord_ecosystem"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "public-edition.json": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "public_edition.py": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "pyproject.toml": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "requirements.txt": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "tests/_sibling_sources.py": {
+   "reason": "test helper used only by omitted tests"
+  },
+  "tests/capture_bundle_fixture.py": {
+   "reason": "test helper used only by omitted tests"
+  },
+  "tests/delivery_win_fixture.py": {
+   "reason": "test helper used only by omitted tests"
+  },
+  "tests/test_build_subset.py": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "tests/test_capture_geometry.py": {
+   "declared_tests": 5,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_contract_duplicate_text_list.py": {
+   "declared_tests": 4,
+   "needs": [
+    "communication",
+    "managed_ai_domain_media",
+    "managed_ai_domain_runtime",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_landing_claim_replay.py": {
+   "declared_tests": 7,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_auth_gate.py": {
+   "declared_tests": 25,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_brand_gate.py": {
+   "declared_tests": 13,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_bundle_guide.py": {
+   "declared_tests": 20,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_canvas_gate.py": {
+   "declared_tests": 20,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_capability_coverage.py": {
+   "declared_tests": 7,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_capability_release.py": {
+   "declared_tests": 9,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_capability_release_gate.py": {
+   "declared_tests": 13,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_capture_bundle.py": {
+   "declared_tests": 31,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_capture_qualification.py": {
+   "declared_tests": 12,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_delivery_wins.py": {
+   "declared_tests": 18,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_frontier_goals.py": {
+   "declared_tests": 15,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_handoff_sdk.py": {
+   "declared_tests": 2,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_identity.py": {
+   "declared_tests": 13,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_journey_growth_bounds.py": {
+   "declared_tests": 7,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_journey_profiler.py": {
+   "declared_tests": 11,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_mounted_discovery.py": {
+   "declared_tests": 8,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_observer.py": {
+   "declared_tests": 33,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_positioning_gate.py": {
+   "declared_tests": 9,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_proof.py": {
+   "declared_tests": 5,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_release_inputs.py": {
+   "declared_tests": 20,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_research_transposition.py": {
+   "declared_tests": 27,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_sensor_binding_sdk.py": {
+   "declared_tests": 1,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_source_evidence.py": {
+   "declared_tests": 5,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_surface_gate.py": {
+   "declared_tests": 19,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_surface_oracle.py": {
+   "declared_tests": 17,
+   "needs": [
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_tenant_context.py": {
+   "declared_tests": 13,
+   "needs": [
+    "coord_ecosystem",
+    "managed_ai_etl",
+    "managed_ai_information"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_products_tooling_upgrades.py": {
+   "declared_tests": 5,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  },
+  "tests/test_public_edition_partition.py": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "tests/test_pyproject.py": {
+   "reason": "upstream tooling, replaced or not shipped"
+  },
+  "tests/test_resume_drift_accrual_adapter.py": {
+   "declared_tests": 6,
+   "needs": [
+    "managed_ai_domain_sdk"
+   ],
+   "reason": "needs sibling packages"
+  }
+ },
+ "omitted_because_of": {
+  "communication": 1,
+  "coord_ecosystem": 9,
+  "managed_ai_domain_media": 1,
+  "managed_ai_domain_runtime": 1,
+  "managed_ai_domain_sdk": 18,
+  "managed_ai_etl": 8,
+  "managed_ai_information": 48
+ },
+ "private_dependencies": {
+  "communication": {
+   "loads_in_turn": [],
+   "omitted_files": 1
+  },
+  "coord_ecosystem": {
+   "loads_in_turn": [
+    "managed_ai_node"
+   ],
+   "omitted_files": 9
+  },
+  "managed_ai_domain_media": {
+   "loads_in_turn": [],
+   "omitted_files": 1
+  },
+  "managed_ai_domain_runtime": {
+   "loads_in_turn": [],
+   "omitted_files": 1
+  },
+  "managed_ai_domain_sdk": {
+   "loads_in_turn": [],
+   "omitted_files": 18
+  },
+  "managed_ai_etl": {
+   "loads_in_turn": [],
+   "omitted_files": 8
+  },
+  "managed_ai_information": {
+   "loads_in_turn": [],
+   "omitted_files": 48
+  }
+ },
+ "reference_descriptors": {
+  "binding": {
+   "path": "reference/full-domain/binding.reference.json",
+   "sha256": "4ff643ae7dcac75690ad5c8d50516d0e9c8e3a9c90ad6da80905decf80754a60"
+  },
+  "domain": {
+   "catalogue_digest_refreshed_to": "1d9ff40457204b49cc174359346b8433837480a8513fbcc804ffc58d94c2804d",
+   "full_package_sha256": "73ac27ac0e974ea5d901db7e93aa4696a6510d710f5af0c2d28f0e0983ae4673",
+   "path": "reference/full-domain/domain.reference.json"
+  },
+  "folder": "reference/full-domain"
+ },
+ "shipped_python": [
+  "bindings/__init__.py",
+  "bindings/conformance/test_products_handoff_adapter.py",
+  "bindings/conformance/test_products_self_improvement_loop.py",
+  "bindings/handoff_adapter.py",
+  "bindings/self_improvement_loop.py",
+  "capture/__init__.py",
+  "capture/geometry.py",
+  "journey_resume_motif.py",
+  "products_capture_fidelity.py",
+  "products_claim_gate.py",
+  "products_claim_wording.py",
+  "products_copy_trial.py",
+  "products_copy_trial_session.py",
+  "products_delivery_fields.py",
+  "products_delivery_measure.py",
+  "products_delivery_moment.py",
+  "products_design_metrics.py",
+  "products_first_result.py",
+  "products_first_visitor_reading.py",
+  "products_goal_affordance.py",
+  "products_guided_tour.py",
+  "products_page_reading.py",
+  "products_policy_ux_copy.py",
+  "products_policy_ux_fixtures.py",
+  "products_policy_ux_gate.py",
+  "products_policy_ux_reading.py",
+  "products_pricing_gate.py",
+  "products_receipt_gate.py",
+  "products_sensor_discovery_binding.py",
+  "products_settings_copy_gate.py",
+  "products_signed_out_gate.py",
+  "products_surface_oracle.py",
+  "products_tenant_context.py",
+  "products_training_gate.py",
+  "products_ux_surface_sensors.py",
+  "products_wire.py",
+  "products_workshop_gate.py",
+  "stats.py",
+  "tests/product_capture_fixture.py",
+  "tests/synthetic_fixture_data.py",
+  "tests/test_contract_products_decision_envelope.py",
+  "tests/test_journey_resume_motif.py",
+  "tests/test_lunar_mark_reproduction.py",
+  "tests/test_products_capture_fidelity.py",
+  "tests/test_products_claim_gate.py",
+  "tests/test_products_copy_trial.py",
+  "tests/test_products_copy_trial_session.py",
+  "tests/test_products_design_metrics.py",
+  "tests/test_products_first_result.py",
+  "tests/test_products_first_visitor_reading.py",
+  "tests/test_products_goal_affordance.py",
+  "tests/test_products_guided_tour.py",
+  "tests/test_products_optional_text.py",
+  "tests/test_products_policy_ux_gate.py",
+  "tests/test_products_port_boundaries.py",
+  "tests/test_products_pricing_gate.py",
+  "tests/test_products_receipt_gate.py",
+  "tests/test_products_sensor_discovery_binding.py",
+  "tests/test_products_settings_copy_gate.py",
+  "tests/test_products_signed_out_gate.py",
+  "tests/test_products_stats.py",
+  "tests/test_products_training_gate.py",
+  "tests/test_products_ux_surface_sensors.py",
+  "tests/test_products_wire.py",
+  "tests/test_products_workshop_gate.py",
+  "tests/test_verification_replay.py",
+  "tests/verification_replay.py",
+  "tests/windrow_tenant.py"
+ ],
+ "shipped_tests": [
+  "bindings/conformance/test_products_handoff_adapter.py",
+  "bindings/conformance/test_products_self_improvement_loop.py",
+  "tests/test_contract_products_decision_envelope.py",
+  "tests/test_journey_resume_motif.py",
+  "tests/test_lunar_mark_reproduction.py",
+  "tests/test_products_capture_fidelity.py",
+  "tests/test_products_claim_gate.py",
+  "tests/test_products_copy_trial.py",
+  "tests/test_products_copy_trial_session.py",
+  "tests/test_products_design_metrics.py",
+  "tests/test_products_first_result.py",
+  "tests/test_products_first_visitor_reading.py",
+  "tests/test_products_goal_affordance.py",
+  "tests/test_products_guided_tour.py",
+  "tests/test_products_optional_text.py",
+  "tests/test_products_policy_ux_gate.py",
+  "tests/test_products_port_boundaries.py",
+  "tests/test_products_pricing_gate.py",
+  "tests/test_products_receipt_gate.py",
+  "tests/test_products_sensor_discovery_binding.py",
+  "tests/test_products_settings_copy_gate.py",
+  "tests/test_products_signed_out_gate.py",
+  "tests/test_products_stats.py",
+  "tests/test_products_training_gate.py",
+  "tests/test_products_ux_surface_sensors.py",
+  "tests/test_products_wire.py",
+  "tests/test_products_workshop_gate.py",
+  "tests/test_verification_replay.py"
+ ],
+ "sibling_imports": 0,
+ "source_tree": "2f9c721b8d25c39fb622ee43c6d698e278d8df9b"
+}

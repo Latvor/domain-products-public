@@ -1,0 +1,20 @@
+{
+  "custody": {
+    "custodian": "product-workspace",
+    "scope": "rivetrun-workspace"
+  },
+  "edition": {
+    "edition": 1,
+    "sha256": "5c8f1d3799f64e505b2e987b714865cdcebb5e66ceb8dde041a820a28a3c14f5"
+  },
+  "format": "products-identity-publication/1",
+  "product_id": "rivetrun",
+  "release_evidence": {
+    "occurrence": "rivetrun-served-20261201.json",
+    "scope": "https://rivetrun.windrow.example",
+    "sha256": "1c024156d11505db0be31e85d2d167a4e0e23ac727952ffd0aa49384363b904d"
+  },
+  "sequence": 1,
+  "state": "published",
+  "supersedes": null
+}

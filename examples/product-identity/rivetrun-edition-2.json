@@ -1,0 +1,509 @@
+{
+  "assets": [
+    {
+      "asset_id": "mark",
+      "bytes": 469,
+      "locator": "brand/mark.svg",
+      "media_type": "image/svg+xml",
+      "role": "mark",
+      "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+    },
+    {
+      "asset_id": "favicon",
+      "bytes": 562,
+      "locator": "brand/favicon.svg",
+      "media_type": "image/svg+xml",
+      "role": "favicon",
+      "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+    }
+  ],
+  "capabilities": [
+    "engine.local-store",
+    "engine.stale-write-refusal",
+    "workspace.shared-hosted",
+    "graph.health-measured"
+  ],
+  "commercial_copy": [
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 387,
+      "copy_id": "home",
+      "locator": "copy/home.json",
+      "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d",
+      "terms": [
+        {
+          "edition": "2026-11-30",
+          "owner": "business-domain",
+          "sha256": "6e28fd2b9d24b3170949f8e0e174f87d913718d79c044b286e1508494b0f3539",
+          "terms_id": "refund"
+        }
+      ]
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/domains/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "5302455f33d96e8b18e0139208fde3afacbbff93fa1ca1968d778ca36705de44"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 229,
+      "copy_id": "domains",
+      "locator": "copy/domains.json",
+      "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198",
+      "terms": []
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/pages/Code.tsx",
+          "scope": "git:windrow-sample-site",
+          "sha256": "6fc8e0dab3def429de856c0ef419415fed81062d4d4a8cde5287da425a62a7b0"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 3061,
+      "copy_id": "code",
+      "locator": "copy/code-2.json",
+      "sha256": "1c24afb75410dd8cb76208619e6bacc02afc6190b605bf3d5131d40a23d1c0a7",
+      "terms": []
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/domains/business/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "4c1a3587844a0fdf2f79b0cf93488b27823bf6314ecf11d6b8f3f7ab1504c082"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 1352,
+      "copy_id": "business",
+      "locator": "copy/business.json",
+      "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643",
+      "terms": []
+    }
+  ],
+  "custody": {
+    "custodian": "product-workspace",
+    "scope": "rivetrun-workspace"
+  },
+  "display_claims": [
+    {
+      "claim_id": "identity.tagline",
+      "copy_id": "home",
+      "evidence": [
+        {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        }
+      ],
+      "modality": "attributed",
+      "node": "tagline",
+      "path": "/"
+    },
+    {
+      "claim_id": "identity.maker-mission",
+      "copy_id": "home",
+      "evidence": [
+        {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        }
+      ],
+      "modality": "attributed",
+      "node": "maker-mission",
+      "path": "/"
+    },
+    {
+      "claim_id": "business-alignment-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-alignment-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-1",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-1",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-2",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-2",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-3",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-3",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-coverage-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-coverage-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-demand-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-demand-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-ask",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-ask",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-bring",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-bring",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-look",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-look",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-health-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-health-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-obligations-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-obligations-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-strategy-map-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-strategy-map-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "code-bottlenecks-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-bottlenecks-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-canvas-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-canvas-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-fixture",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/bundle.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "0aa200fb0b0940361065935d51ecf4fe35a3cafa98b33cd4d8a32450b99b0884"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-fixture",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-labels",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+        },
+        {
+          "occurrence": "records/gh13-case-composed_hub@1",
+          "scope": "windrow-research-studies",
+          "sha256": "9d0db46d45a35c6b1f6eed525ae86f43571ae84d7d3759743859a08d519db106"
+        },
+        {
+          "occurrence": "records/gh13-case-god_node@1",
+          "scope": "windrow-research-studies",
+          "sha256": "58e69789906ce320d13d5a5372e7ada712a4c70e3b3fc86dbcb4afd590451af0"
+        },
+        {
+          "occurrence": "records/gh13-case-giant_research_report@1",
+          "scope": "windrow-research-studies",
+          "sha256": "5353707879227db67a301d6069595a2b6c833b1df236ea5cc06793a45ee5a37f"
+        },
+        {
+          "occurrence": "records/gh13-case-hollow_file_pointer@1",
+          "scope": "windrow-research-studies",
+          "sha256": "3e033633c0003bf44157a8c7d7497941af830a7595b621ac1dabca6b4387b589"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-graph-health-labels",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-graph-health-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-maintenance",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+        },
+        {
+          "occurrence": "records/gh13-census@1",
+          "scope": "windrow-research-studies",
+          "sha256": "ff969b5e125208c8f281dcb9875c82f30f0da2349378603c64b2ed4689c4d62f"
+        },
+        {
+          "occurrence": "records/gh13-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "30b389c61fb0f21508129bb7c5ba8befaeb10dfc6b8431923e2a26b2060ad0fc"
+        },
+        {
+          "occurrence": "records/gh13-review-residuals@3",
+          "scope": "windrow-ecosystem",
+          "sha256": "f128e54e1966cddef0f90fa01bbc21b738eaa21c3950274492ce9f74e4a76a67"
+        },
+        {
+          "occurrence": "records/gh15-residual-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "0690fe5b8127e3c0e658ebb8d96d3759ffbcf3466fd963d05762092b61606f7d"
+        },
+        {
+          "occurrence": "records/gh15-residual-batch-01-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "5577c0c4f6b9ddaae9fb6b504feff3e091e1a80e2f56b45b5833d65ab31777e7"
+        },
+        {
+          "occurrence": "records/gh15-residual-batch-02-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "264a0f8509e84b65333032330b14a099bffde02d1f55a19843b9b90a478dfeaf"
+        },
+        {
+          "occurrence": "records/gh15-residual-batch-03-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "5691f745e1564662e6d53a7c45e78b825bf723d73915be2f3a8855ba9355cd72"
+        },
+        {
+          "occurrence": "records/gh15-residual-batch-04-verification@1",
+          "scope": "windrow-research-studies",
+          "sha256": "7091cef1b60a679f460f20080230f99174d8282332a0ae9d03cb057e0c07da98"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-graph-health-maintenance",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-measured",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+        },
+        {
+          "occurrence": "records/fixture-gh13-classifier-publication@1",
+          "scope": "windrow-ecosystem",
+          "sha256": "7579cb86704a851a4bc03c7854e1b4091af100fe7f3d1f20f20d3103da5bd9ad"
+        },
+        {
+          "occurrence": "records/fixture-gh13-classifier-verification@2",
+          "scope": "windrow-ecosystem",
+          "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+        },
+        {
+          "occurrence": "records/gh13-bind-grammar@3",
+          "scope": "windrow-ecosystem",
+          "sha256": "2263c656f16e11584db0d933e785aa44efe33b9b2afc02c9656c03350fb602f1"
+        },
+        {
+          "occurrence": "records/fixture-gh13-release-verification@1",
+          "scope": "windrow-ecosystem",
+          "sha256": "c2caa546cecdbe6e933efc45ba9e9eb4e9813abb71578fba38f7223a5b4a6c3a"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-graph-health-measured",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-miss",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+        },
+        {
+          "occurrence": "records/fixture-gh13-classifier-verification@2",
+          "scope": "windrow-ecosystem",
+          "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-graph-health-miss",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-qualified",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+        },
+        {
+          "occurrence": "records/fixture-gh13-classifier-verification@2",
+          "scope": "windrow-ecosystem",
+          "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+        },
+        {
+          "occurrence": "records/fixture-gh13-classifier-publication@1",
+          "scope": "windrow-ecosystem",
+          "sha256": "7579cb86704a851a4bc03c7854e1b4091af100fe7f3d1f20f20d3103da5bd9ad"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-graph-health-qualified",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-health-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-health-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-numbers",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-numbers",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-profiling-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-profiling-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-relationships-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-relationships-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "domains-lead",
+      "copy_id": "domains",
+      "evidence": [],
+      "modality": "planned",
+      "node": "domains-lead",
+      "path": "/domains/"
+    }
+  ],
+  "edition": 2,
+  "format": "products-identity-edition/2",
+  "identity": {
+    "display_name": "Rivetrun",
+    "first_mention": "Rivetrun by Windrow",
+    "maker": "Windrow",
+    "maker_site": "https://windrow.example/",
+    "seller": {
+      "contact": "https://rivetrun.windrow.example/enterprise/",
+      "jurisdiction": "Nevada",
+      "legal_name": "Windrow LLC"
+    }
+  },
+  "predecessor": {
+    "edition": 1,
+    "sha256": "5c8f1d3799f64e505b2e987b714865cdcebb5e66ceb8dde041a820a28a3c14f5"
+  },
+  "product_id": "rivetrun",
+  "routes": [
+    "/",
+    "/code/",
+    "/domains/",
+    "/domains/business/"
+  ],
+  "source": {
+    "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/domains/claims.ts",
+    "scope": "git:windrow-sample-site",
+    "sha256": "2c18a2231a7a76b04d3175217a588ecba200113858e417131cd9237612c05421"
+  }
+}

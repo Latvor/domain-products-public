@@ -1,0 +1,982 @@
+{
+  "cases": [
+    {
+      "custody_overrides": {},
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "accepted": true,
+        "projection": {
+          "assets": {
+            "favicon": {
+              "bytes": 562,
+              "media_type": "image/svg+xml",
+              "role": "favicon",
+              "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+            },
+            "mark": {
+              "bytes": 469,
+              "media_type": "image/svg+xml",
+              "role": "mark",
+              "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+            }
+          },
+          "capabilities": [
+            "engine.local-store",
+            "engine.stale-write-refusal",
+            "workspace.shared-hosted",
+            "graph.health-measured"
+          ],
+          "claim_evidence": {
+            "code-fixture": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/bundle.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "0aa200fb0b0940361065935d51ecf4fe35a3cafa98b33cd4d8a32450b99b0884"
+              }
+            ],
+            "code-graph-health-labels": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+              },
+              {
+                "occurrence": "records/gh13-case-composed_hub@1",
+                "scope": "windrow-research-studies",
+                "sha256": "9d0db46d45a35c6b1f6eed525ae86f43571ae84d7d3759743859a08d519db106"
+              },
+              {
+                "occurrence": "records/gh13-case-god_node@1",
+                "scope": "windrow-research-studies",
+                "sha256": "58e69789906ce320d13d5a5372e7ada712a4c70e3b3fc86dbcb4afd590451af0"
+              },
+              {
+                "occurrence": "records/gh13-case-giant_research_report@1",
+                "scope": "windrow-research-studies",
+                "sha256": "5353707879227db67a301d6069595a2b6c833b1df236ea5cc06793a45ee5a37f"
+              },
+              {
+                "occurrence": "records/gh13-case-hollow_file_pointer@1",
+                "scope": "windrow-research-studies",
+                "sha256": "3e033633c0003bf44157a8c7d7497941af830a7595b621ac1dabca6b4387b589"
+              }
+            ],
+            "code-graph-health-maintenance": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+              },
+              {
+                "occurrence": "records/gh13-census@1",
+                "scope": "windrow-research-studies",
+                "sha256": "ff969b5e125208c8f281dcb9875c82f30f0da2349378603c64b2ed4689c4d62f"
+              },
+              {
+                "occurrence": "records/gh13-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "30b389c61fb0f21508129bb7c5ba8befaeb10dfc6b8431923e2a26b2060ad0fc"
+              },
+              {
+                "occurrence": "records/gh13-review-residuals@3",
+                "scope": "windrow-ecosystem",
+                "sha256": "f128e54e1966cddef0f90fa01bbc21b738eaa21c3950274492ce9f74e4a76a67"
+              },
+              {
+                "occurrence": "records/gh15-residual-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "0690fe5b8127e3c0e658ebb8d96d3759ffbcf3466fd963d05762092b61606f7d"
+              },
+              {
+                "occurrence": "records/gh15-residual-batch-01-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "5577c0c4f6b9ddaae9fb6b504feff3e091e1a80e2f56b45b5833d65ab31777e7"
+              },
+              {
+                "occurrence": "records/gh15-residual-batch-02-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "264a0f8509e84b65333032330b14a099bffde02d1f55a19843b9b90a478dfeaf"
+              },
+              {
+                "occurrence": "records/gh15-residual-batch-03-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "5691f745e1564662e6d53a7c45e78b825bf723d73915be2f3a8855ba9355cd72"
+              },
+              {
+                "occurrence": "records/gh15-residual-batch-04-verification@1",
+                "scope": "windrow-research-studies",
+                "sha256": "7091cef1b60a679f460f20080230f99174d8282332a0ae9d03cb057e0c07da98"
+              }
+            ],
+            "code-graph-health-measured": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+              },
+              {
+                "occurrence": "records/fixture-gh13-classifier-publication@1",
+                "scope": "windrow-ecosystem",
+                "sha256": "7579cb86704a851a4bc03c7854e1b4091af100fe7f3d1f20f20d3103da5bd9ad"
+              },
+              {
+                "occurrence": "records/fixture-gh13-classifier-verification@2",
+                "scope": "windrow-ecosystem",
+                "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+              },
+              {
+                "occurrence": "records/gh13-bind-grammar@3",
+                "scope": "windrow-ecosystem",
+                "sha256": "2263c656f16e11584db0d933e785aa44efe33b9b2afc02c9656c03350fb602f1"
+              },
+              {
+                "occurrence": "records/fixture-gh13-release-verification@1",
+                "scope": "windrow-ecosystem",
+                "sha256": "c2caa546cecdbe6e933efc45ba9e9eb4e9813abb71578fba38f7223a5b4a6c3a"
+              }
+            ],
+            "code-graph-health-miss": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+              },
+              {
+                "occurrence": "records/fixture-gh13-classifier-verification@2",
+                "scope": "windrow-ecosystem",
+                "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+              }
+            ],
+            "code-graph-health-qualified": [
+              {
+                "occurrence": "fc64284bf390ee403d8640aac5d651173ee04816:apps/site/src/content/code-showcase/graph-health.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "4a682a4a270866c1acc82082fb516b00c484a2974c313e966883628b912605ab"
+              },
+              {
+                "occurrence": "records/fixture-gh13-classifier-verification@2",
+                "scope": "windrow-ecosystem",
+                "sha256": "a52894e48ab59e09329425de27149c709827c3c032b271ab94425f0d1cbb1cc2"
+              },
+              {
+                "occurrence": "records/fixture-gh13-classifier-publication@1",
+                "scope": "windrow-ecosystem",
+                "sha256": "7579cb86704a851a4bc03c7854e1b4091af100fe7f3d1f20f20d3103da5bd9ad"
+              }
+            ],
+            "identity.maker-mission": [
+              {
+                "occurrence": "/ served 2026-12-01T21:21:35Z",
+                "scope": "https://rivetrun.windrow.example",
+                "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+              }
+            ],
+            "identity.tagline": [
+              {
+                "occurrence": "/ served 2026-12-01T21:21:35Z",
+                "scope": "https://rivetrun.windrow.example",
+                "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+              }
+            ]
+          },
+          "claim_registry": {
+            "business-alignment-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-1": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-2": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-3": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-coverage-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-demand-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-ask": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-bring": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-look": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-health-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-obligations-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-strategy-map-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "code-bottlenecks-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-canvas-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-fixture": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-labels": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-graph-health-maintenance": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-measured": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-miss": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-qualified": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-health-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-numbers": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-profiling-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-relationships-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "domains-lead": {
+              "modality": "planned",
+              "path": "/domains/"
+            },
+            "identity.maker-mission": {
+              "modality": "attributed",
+              "path": "/"
+            },
+            "identity.tagline": {
+              "modality": "attributed",
+              "path": "/"
+            }
+          },
+          "claims": {
+            "business-alignment-finding": "1 objective has no assets behind it, and 3 of 42 assets serve no goal. 30 requirements are grouped by objective.",
+            "business-chip-1": "Which goals have nothing behind them?",
+            "business-chip-2": "What have we promised but not proven?",
+            "business-chip-3": "What serves no goal?",
+            "business-coverage-finding": "8 top requirements across 6 segment and tier columns: 16 of 34 in-scope cells settled, 18 need action. 14 cells are out of scope.",
+            "business-demand-finding": "Top mover: Same-day delivery asked for, 7 to 14 a week. 2 weekly counts are withheld below 5.",
+            "business-door-ask": "Ask the sample Planned.",
+            "business-door-bring": "Try your own documents Planned.",
+            "business-door-look": "Look around the sample Planned.",
+            "business-health-finding": "Week 6: requirements covered 55%, days to acceptance proof 9 days, decisions held 2.",
+            "business-obligations-finding": "2 of 12 obligations lack acceptance proof: Recall contact within 4 hours (No delivery record attached); Shelf-life label on every crate (Label photos not linked).",
+            "business-strategy-map-finding": "1 of 5 objectives is unbacked: Launch the regional subscription box. Rank 1 has 42% proven, up to 61% possible.",
+            "code-bottlenecks-lede": "A bottleneck is a large file that many others depend on and that changes often. Splitting or merging code moves its rank.",
+            "code-canvas-lede": "Each request below opens the same view as the controls beside it. The layout stays put when the lens changes.",
+            "code-fixture": "The charts below are illustrative, for an invented parcel-routing service. No profiler run produced them yet. The work graph block marked measured is the exception.",
+            "code-graph-health-labels": "Four structural labels, healthy first Label What it marks Held-out records labeled correctly Healthy composed container One purpose, two or more live atomic children reached by declared composition, and nothing of its own left uncovered. 2 of 2 Overladen god node Two or more obligations with different owners, tests or acceptance packed into one record, such as a bundle of predictions. 2 of 2 Giant research report A research body holding three or more independently revisable findings, with their grounds, that are not yet children of their own. 3 of 3 Hollow file-pointer wrapper A record whose answer lives in a file it points to, with no usable content and no semantic children of its own. 1 of 2",
+            "code-graph-health-lede": "Agents record what they find in a graph. That graph is measured too: overloaded records, predictions that bundle several claims, and records that only point to a file.",
+            "code-graph-health-maintenance": "Giant research reports decomposed 94 Compound forecasts decomposed 13 Records reaching their goal within two links 100% Raw carriers left 0 Attributable lint 0 New cycles between records 0",
+            "code-graph-health-measured": "Not illustrative: these labels and counts come from Windrow's own research graph, each traced to a commit and a graph record on the receipts page.",
+            "code-graph-health-miss": "One miss. A file pointer whose only other link reaches another file pointer was labeled atomic: a resolved pointer child counts as a semantic child.",
+            "code-graph-health-qualified": "19 of 20 held-out records labeled correctly at the qualifying profiler revision; 13 of 13 same-degree pairs told apart; 3 abstentions name the missing witness.",
+            "code-health-lede": "Each revision's counts on one shared axis: import cycles, shortcuts past a boundary, files over 1,000 lines, suppressed findings, and whether each gate passed.",
+            "code-lede": "Planned: Rivetrun profiles each revision of a connected repository and keeps the findings over time.",
+            "code-numbers": "Modules 11 Import cycles 1 Open findings 5 At revision 6, 2026-11-16",
+            "code-profiling-lede": "Width shows how much code a change has to read, in tokens; shade shows the hotspot score. Test-suite and agent work times appear only where measured.",
+            "code-relationships-lede": "Modules and the imports between them, with cycles, shortcuts past a boundary, files that change together without importing each other, and durable writes.",
+            "domains-lead": "Each domain page walks one sample through the same frame: a few questions, a lens for each, and how it changes over time.",
+            "identity.maker-mission": "Our mission: to change how people work with AI. You shouldn’t have to know what to ask for.",
+            "identity.tagline": "Rivetrun by Windrow puts every AI agent's work on one live map. You see what moved, trace why a task stalled, and redirect agents in plain English before anything ships."
+          },
+          "commercial_copy": [
+            {
+              "copy_id": "business",
+              "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643"
+            },
+            {
+              "copy_id": "code",
+              "sha256": "1c24afb75410dd8cb76208619e6bacc02afc6190b605bf3d5131d40a23d1c0a7"
+            },
+            {
+              "copy_id": "domains",
+              "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198"
+            },
+            {
+              "copy_id": "home",
+              "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d"
+            }
+          ],
+          "edition": {
+            "edition": 2,
+            "product_id": "rivetrun",
+            "sha256": "5c48ac6904a8ed93faba06a49c523be3eda32a322f294be9df9720327ceafea8"
+          },
+          "identity": {
+            "display_name": "Rivetrun",
+            "first_mention": "Rivetrun by Windrow",
+            "maker": "Windrow",
+            "maker_site": "https://windrow.example/",
+            "seller": {
+              "contact": "https://rivetrun.windrow.example/enterprise/",
+              "jurisdiction": "Nevada",
+              "legal_name": "Windrow LLC"
+            }
+          },
+          "publication_sha256": "d448538a42203404bab520f447d78d6016d438213f2f3fc73817da56128f2515",
+          "routes": [
+            "/",
+            "/code/",
+            "/domains/",
+            "/domains/business/"
+          ]
+        }
+      },
+      "finding": "C05",
+      "id": "c05-current-edition",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "Site and console read one published edition and render the same identity values, claim registry and asset digests."
+    },
+    {
+      "custody_overrides": {},
+      "edition": "rivetrun-edition-1.json",
+      "expect": {
+        "rejected": "stale-edition",
+        "subject": "edition 1"
+      },
+      "finding": "C05",
+      "id": "c05-stale-edition",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "A surface still pinned to the superseded edition is refused, so the live site cannot keep the claims the head replaced."
+    },
+    {
+      "custody_overrides": {
+        "brand/mark.svg": null
+      },
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "rejected": "missing-content",
+        "subject": "brand/mark.svg"
+      },
+      "finding": "C05",
+      "id": "c05-missing-mark",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "An asset the edition binds but custody cannot supply is refused."
+    },
+    {
+      "custody_overrides": {
+        "brand/mark.svg": {
+          "utf8": "<svg xmlns=\"http://www.w3.org/2000/svg\"/>\n"
+        }
+      },
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "rejected": "changed-content",
+        "subject": "brand/mark.svg"
+      },
+      "finding": "C05",
+      "id": "c05-changed-mark",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "Asset bytes that differ from the pinned digest are refused."
+    },
+    {
+      "custody_overrides": {},
+      "edition": "rivetrun-edition-1.json",
+      "expect": {
+        "accepted": true,
+        "projection": {
+          "assets": {
+            "favicon": {
+              "bytes": 562,
+              "media_type": "image/svg+xml",
+              "role": "favicon",
+              "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+            },
+            "mark": {
+              "bytes": 469,
+              "media_type": "image/svg+xml",
+              "role": "mark",
+              "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+            }
+          },
+          "capabilities": [
+            "engine.local-store",
+            "engine.stale-write-refusal",
+            "workspace.shared-hosted"
+          ],
+          "claim_evidence": {
+            "code-fixture": [
+              {
+                "occurrence": "fe288d0d1fa550647e830cfe0c5c8fda28c29535:apps/site/src/content/code-showcase/bundle.json",
+                "scope": "git:windrow-sample-site",
+                "sha256": "0aa200fb0b0940361065935d51ecf4fe35a3cafa98b33cd4d8a32450b99b0884"
+              }
+            ],
+            "identity.maker-mission": [
+              {
+                "occurrence": "/ served 2026-12-01T21:21:35Z",
+                "scope": "https://rivetrun.windrow.example",
+                "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+              }
+            ],
+            "identity.tagline": [
+              {
+                "occurrence": "/ served 2026-12-01T21:21:35Z",
+                "scope": "https://rivetrun.windrow.example",
+                "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+              }
+            ]
+          },
+          "claim_registry": {
+            "business-alignment-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-1": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-2": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-chip-3": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-coverage-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-demand-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-ask": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-bring": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-door-look": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-health-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-obligations-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "business-strategy-map-finding": {
+              "modality": "planned",
+              "path": "/domains/business/"
+            },
+            "code-bottlenecks-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-canvas-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-fixture": {
+              "modality": "demonstrated",
+              "path": "/code/"
+            },
+            "code-graph-health-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-health-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-numbers": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-profiling-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "code-relationships-lede": {
+              "modality": "planned",
+              "path": "/code/"
+            },
+            "domains-lead": {
+              "modality": "planned",
+              "path": "/domains/"
+            },
+            "identity.maker-mission": {
+              "modality": "attributed",
+              "path": "/"
+            },
+            "identity.tagline": {
+              "modality": "attributed",
+              "path": "/"
+            }
+          },
+          "claims": {
+            "business-alignment-finding": "1 objective has no assets behind it, and 3 of 42 assets serve no goal. 30 requirements are grouped by objective.",
+            "business-chip-1": "Which goals have nothing behind them?",
+            "business-chip-2": "What have we promised but not proven?",
+            "business-chip-3": "What serves no goal?",
+            "business-coverage-finding": "8 top requirements across 6 segment and tier columns: 16 of 34 in-scope cells settled, 18 need action. 14 cells are out of scope.",
+            "business-demand-finding": "Top mover: Same-day delivery asked for, 7 to 14 a week. 2 weekly counts are withheld below 5.",
+            "business-door-ask": "Ask the sample Planned.",
+            "business-door-bring": "Try your own documents Planned.",
+            "business-door-look": "Look around the sample Planned.",
+            "business-health-finding": "Week 6: requirements covered 55%, days to acceptance proof 9 days, decisions held 2.",
+            "business-obligations-finding": "2 of 12 obligations lack acceptance proof: Recall contact within 4 hours (No delivery record attached); Shelf-life label on every crate (Label photos not linked).",
+            "business-strategy-map-finding": "1 of 5 objectives is unbacked: Launch the regional subscription box. Rank 1 has 42% proven, up to 61% possible.",
+            "code-bottlenecks-lede": "A bottleneck is a file that many others depend on and that changes often. Its rank moves as code is split or joined.",
+            "code-canvas-lede": "Each request below opens the same view as the controls beside it. The layout stays put when the lens changes.",
+            "code-fixture": "The figures below are illustrative, for an invented parcel-routing service. No profiler run produced them yet.",
+            "code-graph-health-lede": "Agents record what they find in a graph. That graph is measured too: overloaded records, predictions that bundle several claims, and records that only point to a file.",
+            "code-health-lede": "Counts per revision on one axis: cycles, boundary shortcuts, very large files, and the result of each gate.",
+            "code-lede": "Planned: Rivetrun profiles each revision of a connected repository and keeps the findings over time.",
+            "code-numbers": "Modules 11 Import cycles 1 Open findings 5 At revision 6, 2026-11-16",
+            "code-profiling-lede": "Width shows how much code a change has to read; shade shows the hotspot score. Test-suite time and agent work time appear where they were measured.",
+            "code-relationships-lede": "Modules, the imports between them, cycles, shortcuts past a boundary, and files that change together without importing each other.",
+            "domains-lead": "Each domain page walks one sample through the same frame: a few questions, a lens for each, and how it changes over time.",
+            "identity.maker-mission": "Our mission: to change how people work with AI. You shouldn’t have to know what to ask for.",
+            "identity.tagline": "Rivetrun by Windrow puts every AI agent's work on one live map. You see what moved, trace why a task stalled, and redirect agents in plain English before anything ships."
+          },
+          "commercial_copy": [
+            {
+              "copy_id": "business",
+              "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643"
+            },
+            {
+              "copy_id": "code",
+              "sha256": "c1728ba2aa5889eea92be8221dc24117fa46497bb91e4d0e6c827f55d57208fb"
+            },
+            {
+              "copy_id": "domains",
+              "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198"
+            },
+            {
+              "copy_id": "home",
+              "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d"
+            }
+          ],
+          "edition": {
+            "edition": 1,
+            "product_id": "rivetrun",
+            "sha256": "5c8f1d3799f64e505b2e987b714865cdcebb5e66ceb8dde041a820a28a3c14f5"
+          },
+          "identity": {
+            "display_name": "Rivetrun",
+            "first_mention": "Rivetrun by Windrow",
+            "maker": "Windrow",
+            "maker_site": "https://windrow.example/",
+            "seller": {
+              "contact": "https://rivetrun.windrow.example/enterprise/",
+              "jurisdiction": "Nevada",
+              "legal_name": "Windrow LLC"
+            }
+          },
+          "publication_sha256": "25827821059e8daa56b39a6936d0ce94da450729ddddd7d04f03a3e725267c8b",
+          "routes": [
+            "/",
+            "/code/",
+            "/domains/",
+            "/domains/business/"
+          ]
+        }
+      },
+      "finding": "C06",
+      "id": "c06-current-copy",
+      "publication": "rivetrun-publication-1.json",
+      "purpose": "Display claims come only from approved copy bound to the published edition, each with its route and modality."
+    },
+    {
+      "custody_overrides": {},
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "rejected": "unpublished-edition",
+        "subject": "edition 2"
+      },
+      "finding": "C06",
+      "id": "c06-unpublished-successor",
+      "publication": "rivetrun-publication-1.json",
+      "purpose": "Copy and Graph Health claims from an edition the publication head has not published yet are refused."
+    },
+    {
+      "custody_overrides": {
+        "copy/code-2.json": null
+      },
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "rejected": "missing-content",
+        "subject": "copy/code-2.json"
+      },
+      "finding": "C06",
+      "id": "c06-missing-copy",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "Approved copy that custody cannot supply is refused."
+    },
+    {
+      "custody_overrides": {
+        "copy/code-2.json": {
+          "utf8": "{\n  \"copy_id\": \"code\",\n  \"format\": \"products-approved-copy/1\",\n  \"nodes\": {\n    \"code-bottlenecks-lede\": \"A bottleneck is a large file that many others depend on and that changes often. Splitting or merging code moves its rank.\",\n    \"code-canvas-lede\": \"Each request below opens the same view as the controls beside it. The layout stays put when the lens changes.\",\n    \"code-fixture\": \"The charts below are illustrative, for an invented parcel-routing service. No profiler run produced them yet. The work graph block marked measured is the exception.\",\n    \"code-graph-health-labels\": \"Four structural labels, healthy first Label What it marks Held-out records labeled correctly Healthy composed container One purpose, two or more live atomic children reached by declared composition, and nothing of its own left uncovered. 2 of 2 Overladen god node Two or more obligations with different owners, tests or acceptance packed into one record, such as a bundle of predictions. 2 of 2 Giant research report A research body holding three or more independently revisable findings, with their grounds, that are not yet children of their own. 3 of 3 Hollow file-pointer wrapper A record whose answer lives in a file it points to, with no usable content and no semantic children of its own. 1 of 2\",\n    \"code-graph-health-lede\": \"Agents record what they find in a graph. That graph is measured too: overloaded records, predictions that bundle several claims, and records that only point to a file.\",\n    \"code-graph-health-maintenance\": \"Giant research reports decomposed 94 Compound forecasts decomposed 13 Records reaching their goal within two links 100% Raw carriers left 0 Attributable lint 0 New cycles between records 0\",\n    \"code-graph-health-measured\": \"Not illustrative: these labels and counts come from a research graph, each traced to a commit and a graph record on the receipts page.\",\n    \"code-graph-health-miss\": \"One miss. A file pointer whose only other link reaches another file pointer was labeled atomic: a resolved pointer child counts as a semantic child.\",\n    \"code-graph-health-qualified\": \"19 of 20 held-out records labeled correctly at the qualifying profiler revision; 13 of 13 same-degree pairs told apart; 3 abstentions name the missing witness.\",\n    \"code-health-lede\": \"Each revision's counts on one shared axis: import cycles, shortcuts past a boundary, files over 1,000 lines, suppressed findings, and whether each gate passed.\",\n    \"code-lede\": \"Planned: Rivetrun profiles each revision of a connected repository and keeps the findings over time.\",\n    \"code-numbers\": \"Modules 11 Import cycles 1 Open findings 5 At revision 6, 2026-11-16\",\n    \"code-profiling-lede\": \"Width shows how much code a change has to read, in tokens; shade shows the hotspot score. Test-suite and agent work times appear only where measured.\",\n    \"code-relationships-lede\": \"Modules and the imports between them, with cycles, shortcuts past a boundary, files that change together without importing each other, and durable writes.\"\n  }\n}\n"
+        }
+      },
+      "edition": "rivetrun-edition-2.json",
+      "expect": {
+        "rejected": "changed-content",
+        "subject": "copy/code-2.json"
+      },
+      "finding": "C06",
+      "id": "c06-changed-copy",
+      "publication": "rivetrun-publication-2.json",
+      "purpose": "Approved copy whose bytes changed after approval is refused."
+    }
+  ],
+  "contract": {
+    "approved_copy_format": "products-approved-copy/1",
+    "claim_modalities": [
+      "demonstrated",
+      "planned",
+      "attributed"
+    ],
+    "domain": "products",
+    "edition_format": "products-identity-edition/2",
+    "edition_kind": "products-identity-edition",
+    "publication_kind": "products-identity-publication",
+    "version": "1.7.0"
+  },
+  "custody_scope": "rivetrun-workspace",
+  "files": {
+    "custody/brand/favicon.svg": {
+      "bytes": 562,
+      "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+    },
+    "custody/brand/mark.svg": {
+      "bytes": 469,
+      "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+    },
+    "custody/copy/business.json": {
+      "bytes": 1352,
+      "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643"
+    },
+    "custody/copy/code-1.json": {
+      "bytes": 1393,
+      "sha256": "c1728ba2aa5889eea92be8221dc24117fa46497bb91e4d0e6c827f55d57208fb"
+    },
+    "custody/copy/code-2.json": {
+      "bytes": 3061,
+      "sha256": "1c24afb75410dd8cb76208619e6bacc02afc6190b605bf3d5131d40a23d1c0a7"
+    },
+    "custody/copy/domains.json": {
+      "bytes": 229,
+      "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198"
+    },
+    "custody/copy/home.json": {
+      "bytes": 387,
+      "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d"
+    },
+    "rivetrun-edition-1.json": {
+      "bytes": 9274,
+      "sha256": "5c8f1d3799f64e505b2e987b714865cdcebb5e66ceb8dde041a820a28a3c14f5"
+    },
+    "rivetrun-edition-2.json": {
+      "bytes": 16068,
+      "sha256": "5c48ac6904a8ed93faba06a49c523be3eda32a322f294be9df9720327ceafea8"
+    },
+    "rivetrun-publication-1.json": {
+      "bytes": 562,
+      "sha256": "25827821059e8daa56b39a6936d0ce94da450729ddddd7d04f03a3e725267c8b"
+    },
+    "rivetrun-publication-2.json": {
+      "bytes": 697,
+      "sha256": "d448538a42203404bab520f447d78d6016d438213f2f3fc73817da56128f2515"
+    },
+    "rivetrun-served-20261201.json": {
+      "bytes": 4002,
+      "sha256": "1c024156d11505db0be31e85d2d167a4e0e23ac727952ffd0aa49384363b904d"
+    }
+  },
+  "format": "products-identity-fixtures/1",
+  "served": {
+    "drift": {
+      "rivetrun-edition-1.json": {
+        "aligned": true,
+        "changed": [],
+        "unobserved_routes": [],
+        "unregistered": [],
+        "unserved": []
+      },
+      "rivetrun-edition-2.json": {
+        "aligned": false,
+        "changed": [
+          [
+            "/code/",
+            "code-bottlenecks-lede"
+          ],
+          [
+            "/code/",
+            "code-fixture"
+          ],
+          [
+            "/code/",
+            "code-health-lede"
+          ],
+          [
+            "/code/",
+            "code-profiling-lede"
+          ],
+          [
+            "/code/",
+            "code-relationships-lede"
+          ]
+        ],
+        "unobserved_routes": [],
+        "unregistered": [],
+        "unserved": [
+          [
+            "/code/",
+            "code-graph-health-labels"
+          ],
+          [
+            "/code/",
+            "code-graph-health-maintenance"
+          ],
+          [
+            "/code/",
+            "code-graph-health-measured"
+          ],
+          [
+            "/code/",
+            "code-graph-health-miss"
+          ],
+          [
+            "/code/",
+            "code-graph-health-qualified"
+          ]
+        ]
+      }
+    },
+    "observation": "rivetrun-served-20261201.json",
+    "observed_at": "2026-12-01T21:21:35Z",
+    "origin": "https://rivetrun.windrow.example"
+  },
+  "site_registry": {
+    "claims": {
+      "business-alignment-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-chip-1": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-chip-2": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-chip-3": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-coverage-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-demand-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-door-ask": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-door-bring": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-door-look": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-health-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-obligations-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "business-strategy-map-finding": {
+        "modality": "planned",
+        "path": "/domains/business/"
+      },
+      "code-bottlenecks-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-canvas-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-fixture": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-graph-health-labels": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-graph-health-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-graph-health-maintenance": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-graph-health-measured": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-graph-health-miss": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-graph-health-qualified": {
+        "modality": "demonstrated",
+        "path": "/code/"
+      },
+      "code-health-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-numbers": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-profiling-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "code-relationships-lede": {
+        "modality": "planned",
+        "path": "/code/"
+      },
+      "domains-lead": {
+        "modality": "planned",
+        "path": "/domains/"
+      }
+    },
+    "commit": "fc64284bf390ee403d8640aac5d651173ee04816",
+    "path": "apps/site/src/domains/claims.ts",
+    "repo": "windrow-sample-site",
+    "sha256": "2c18a2231a7a76b04d3175217a588ecba200113858e417131cd9237612c05421"
+  },
+  "source_findings": {
+    "C05": {
+      "replaces": {
+        "apps/console/src/assets/brand/favicon.svg": [
+          "assets.favicon"
+        ],
+        "apps/console/src/brand.ts#BRAND": [
+          "identity.display_name",
+          "identity.first_mention",
+          "identity.maker",
+          "identity.seller.legal_name",
+          "identity.seller.contact"
+        ],
+        "apps/site/src/brand-kit/favicon.svg": [
+          "assets.favicon"
+        ],
+        "apps/site/src/brand.ts#BRAND": [
+          "identity.display_name",
+          "identity.maker",
+          "identity.seller",
+          "identity.maker_site",
+          "claims.identity.maker-mission"
+        ],
+        "apps/site/src/domains/claims.ts#CLAIMS": [
+          "claim_registry"
+        ]
+      },
+      "repo": "windrow-sample-site",
+      "retained_by_consumer": [
+        "image sizes",
+        "accessible labels",
+        "deployment origin",
+        "UI rendering"
+      ]
+    },
+    "C06": {
+      "replaces": {
+        "apps/site/src/content/landing-copy.ts#landingCopy": [
+          "commercial_copy",
+          "claims"
+        ],
+        "apps/site/src/copy.tsx#OVERRIDES": [
+          "commercial_copy"
+        ]
+      },
+      "repo": "windrow-sample-site",
+      "retained_by_consumer": [
+        "page rendering",
+        "authorized delivery",
+        "release selection"
+      ],
+      "terms_owner": "business-domain"
+    }
+  }
+}

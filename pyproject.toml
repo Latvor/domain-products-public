@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools==84.2.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "managed-ai-domain-products"
+version = "1.17.0"
+description = "Products practices, checks and examples as a standalone library: no sibling packages, not a mountable domain."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+
+# This edition holds the Python modules and tests that need no sibling package. It ships no
+# domain.json and no bindings/binding.json, so it cannot be mounted as a domain: see SUBSET.txt.
+[tool.setuptools]
+packages = ["bindings", "capture"]
+py-modules = [
+    "journey_resume_motif",
+    "products_capture_fidelity",
+    "products_claim_gate",
+    "products_claim_wording",
+    "products_copy_trial",
+    "products_copy_trial_session",
+    "products_delivery_fields",
+    "products_delivery_measure",
+    "products_delivery_moment",
+    "products_design_metrics",
+    "products_first_result",
+    "products_first_visitor_reading",
+    "products_goal_affordance",
+    "products_guided_tour",
+    "products_page_reading",
+    "products_policy_ux_copy",
+    "products_policy_ux_fixtures",
+    "products_policy_ux_gate",
+    "products_policy_ux_reading",
+    "products_pricing_gate",
+    "products_receipt_gate",
+    "products_sensor_discovery_binding",
+    "products_settings_copy_gate",
+    "products_signed_out_gate",
+    "products_surface_oracle",
+    "products_tenant_context",
+    "products_training_gate",
+    "products_ux_surface_sensors",
+    "products_wire",
+    "products_workshop_gate",
+    "stats",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "bindings/conformance"]

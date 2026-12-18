@@ -1,0 +1,340 @@
+{
+  "assets": [
+    {
+      "asset_id": "mark",
+      "bytes": 469,
+      "locator": "brand/mark.svg",
+      "media_type": "image/svg+xml",
+      "role": "mark",
+      "sha256": "afdeed233246769851ad0476eb308f65249a21cfb3c79a284f52e1fd7dacd680"
+    },
+    {
+      "asset_id": "favicon",
+      "bytes": 562,
+      "locator": "brand/favicon.svg",
+      "media_type": "image/svg+xml",
+      "role": "favicon",
+      "sha256": "4d315e54c95bee3a8d63f3c2623204411488d7711de484a52b595a0c5298d96f"
+    }
+  ],
+  "capabilities": [
+    "engine.local-store",
+    "engine.stale-write-refusal",
+    "workspace.shared-hosted"
+  ],
+  "commercial_copy": [
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 387,
+      "copy_id": "home",
+      "locator": "copy/home.json",
+      "sha256": "cceef9e090c1122d78796f770ec29bfeb80020b9cb73f52365b78324f01e947d",
+      "terms": [
+        {
+          "edition": "2026-11-30",
+          "owner": "business-domain",
+          "sha256": "6e28fd2b9d24b3170949f8e0e174f87d913718d79c044b286e1508494b0f3539",
+          "terms_id": "refund"
+        }
+      ]
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/domains/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "5302455f33d96e8b18e0139208fde3afacbbff93fa1ca1968d778ca36705de44"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 229,
+      "copy_id": "domains",
+      "locator": "copy/domains.json",
+      "sha256": "229bd66f1081cef9c5587534bf176c8d166389b42186fe5e2ecd4893d4c9a198",
+      "terms": []
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/code/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "13ed4fd515b3085f2d42fa1608d0e84aff4d6a0b88a34ce5b61b0f1511374a10"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 1393,
+      "copy_id": "code",
+      "locator": "copy/code-1.json",
+      "sha256": "c1728ba2aa5889eea92be8221dc24117fa46497bb91e4d0e6c827f55d57208fb",
+      "terms": []
+    },
+    {
+      "approval": {
+        "evidence": {
+          "occurrence": "/domains/business/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "4c1a3587844a0fdf2f79b0cf93488b27823bf6314ecf11d6b8f3f7ab1504c082"
+        },
+        "role": "product-owner",
+        "state": "approved"
+      },
+      "bytes": 1352,
+      "copy_id": "business",
+      "locator": "copy/business.json",
+      "sha256": "d51ab9f421fc06bd69c2ecaf35dc71ca383e41fd85a61dc259cb69532c78e643",
+      "terms": []
+    }
+  ],
+  "custody": {
+    "custodian": "product-workspace",
+    "scope": "rivetrun-workspace"
+  },
+  "display_claims": [
+    {
+      "claim_id": "identity.tagline",
+      "copy_id": "home",
+      "evidence": [
+        {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        }
+      ],
+      "modality": "attributed",
+      "node": "tagline",
+      "path": "/"
+    },
+    {
+      "claim_id": "identity.maker-mission",
+      "copy_id": "home",
+      "evidence": [
+        {
+          "occurrence": "/ served 2026-12-01T21:21:35Z",
+          "scope": "https://rivetrun.windrow.example",
+          "sha256": "3526bdee66d6413dd35c7ccc1a9f1f4d51147008f33e0ebd6cb3ee54bb0edae1"
+        }
+      ],
+      "modality": "attributed",
+      "node": "maker-mission",
+      "path": "/"
+    },
+    {
+      "claim_id": "business-alignment-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-alignment-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-1",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-1",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-2",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-2",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-chip-3",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-chip-3",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-coverage-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-coverage-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-demand-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-demand-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-ask",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-ask",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-bring",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-bring",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-door-look",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-door-look",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-health-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-health-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-obligations-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-obligations-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "business-strategy-map-finding",
+      "copy_id": "business",
+      "evidence": [],
+      "modality": "planned",
+      "node": "business-strategy-map-finding",
+      "path": "/domains/business/"
+    },
+    {
+      "claim_id": "code-bottlenecks-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-bottlenecks-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-canvas-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-canvas-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-fixture",
+      "copy_id": "code",
+      "evidence": [
+        {
+          "occurrence": "fe288d0d1fa550647e830cfe0c5c8fda28c29535:apps/site/src/content/code-showcase/bundle.json",
+          "scope": "git:windrow-sample-site",
+          "sha256": "0aa200fb0b0940361065935d51ecf4fe35a3cafa98b33cd4d8a32450b99b0884"
+        }
+      ],
+      "modality": "demonstrated",
+      "node": "code-fixture",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-graph-health-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-graph-health-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-health-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-health-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-numbers",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-numbers",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-profiling-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-profiling-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "code-relationships-lede",
+      "copy_id": "code",
+      "evidence": [],
+      "modality": "planned",
+      "node": "code-relationships-lede",
+      "path": "/code/"
+    },
+    {
+      "claim_id": "domains-lead",
+      "copy_id": "domains",
+      "evidence": [],
+      "modality": "planned",
+      "node": "domains-lead",
+      "path": "/domains/"
+    }
+  ],
+  "edition": 1,
+  "format": "products-identity-edition/2",
+  "identity": {
+    "display_name": "Rivetrun",
+    "first_mention": "Rivetrun by Windrow",
+    "maker": "Windrow",
+    "maker_site": "https://windrow.example/",
+    "seller": {
+      "contact": "https://rivetrun.windrow.example/enterprise/",
+      "jurisdiction": "Nevada",
+      "legal_name": "Windrow LLC"
+    }
+  },
+  "predecessor": null,
+  "product_id": "rivetrun",
+  "routes": [
+    "/",
+    "/code/",
+    "/domains/",
+    "/domains/business/"
+  ],
+  "source": {
+    "occurrence": "rivetrun-served-20261201.json",
+    "scope": "https://rivetrun.windrow.example",
+    "sha256": "1c024156d11505db0be31e85d2d167a4e0e23ac727952ffd0aa49384363b904d"
+  }
+}

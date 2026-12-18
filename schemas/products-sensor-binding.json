@@ -1,0 +1,162 @@
+{
+  "$id": "products-sensor-binding/1",
+  "title": "Products Sensor Binding",
+  "description": "Structural framing contract for Products observation channels without hardcoded model bans, scout tiers, or Nyquist ceilings.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "chunking",
+    "channels"
+  ],
+  "properties": {
+    "format": {
+      "type": "string",
+      "const": "products-sensor-binding/1"
+    },
+    "profiling_engine": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "command"
+      ],
+      "properties": {
+        "command": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "registry_format": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "operations": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        }
+      }
+    },
+    "chunking": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "no_middle_truncation",
+        "max_chunk_bytes",
+        "overlap_bytes"
+      ],
+      "properties": {
+        "no_middle_truncation": {
+          "type": "boolean",
+          "const": true
+        },
+        "max_chunk_bytes": {
+          "type": "integer",
+          "minimum": 64,
+          "maximum": 12288
+        },
+        "overlap_bytes": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12287
+        }
+      }
+    },
+    "transducer_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "model_floor": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "mechanism": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "max_dimensions_per_prompt": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "products_max_batch_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "code_max_batch_size": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "scout": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "model_id"
+          ],
+          "properties": {
+            "scout_tier": {
+              "type": "string"
+            },
+            "model_id": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            },
+            "effort": {
+              "type": "string"
+            },
+            "calibration_receipt_sha": {
+              "type": "string",
+              "pattern": "^([0-9a-f]{64})?$"
+            }
+          }
+        }
+      }
+    },
+    "channels": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "sensor_id",
+          "tier",
+          "covered_surfaces"
+        ],
+        "properties": {
+          "sensor_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "tier": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "q_levels": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "open_residual": {
+            "type": "boolean"
+          },
+          "covered_surfaces": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "pattern": "\\S"
+            }
+          }
+        }
+      }
+    }
+  }
+}

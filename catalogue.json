@@ -1,0 +1,160 @@
+{
+  "format": "managed-ai-source-catalogue/1",
+  "id": "products-catalogue",
+  "version": "1.17.0",
+  "title": "Product Vision, Evidence, and Delivery",
+  "summary": "Practices for product direction, delivery, source-bound progress, route-scoped landing journeys, portable product identity, a tenant context discovered from mounted domains, and tenant-agnostic buyer-smell, brand-mark, positioning, evidence-receipt, auth-honesty, workshop-scale and signed-out canvas qualification gates, and landing-competence validators for claim wording, first-result exercises and truthful goal affordances, and product-capture fidelity, guided-tour overlay and candidate-versus-promoted design-metric qualifiers.",
+  "source_root": ".",
+  "sources": [
+    {
+      "id": "products/README.md",
+      "path": "README.md",
+      "title": "Product Vision, Evidence, and Delivery",
+      "kind": "document",
+      "summary": "Generalized practices for product direction, frozen builds, independent review, live promotion, landing journeys, and owned findings. The signed-out canvas gate documents viewport-mislabeled, capture-pair-unjoined, queries-not-simultaneous, capture-malformed, intent-answer-overwritten, oracle-disagrees and capture-format-outdated.",
+      "exposure": "available",
+      "bytes": 41115,
+      "sha256": "f6491420a69ad0798d57e9894118e2a0ae0c6dc23bea6c9bae711901c1cf18cb"
+    },
+    {
+      "id": "products/practices/product-vision-and-direction.md",
+      "path": "practices/product-vision-and-direction.md",
+      "title": "Product Vision and Direction",
+      "kind": "procedure",
+      "summary": "Pin the direction, disposition, and measured user decision, with an owner for every remainder.",
+      "exposure": "available",
+      "bytes": 1276,
+      "sha256": "e20acf3636ccf554846c3effde2152a07749756ac1b07e6fdb70cac4a6626439"
+    },
+    {
+      "id": "products/practices/product-builds-and-rounds.md",
+      "path": "practices/product-builds-and-rounds.md",
+      "title": "Product Builds and Rounds",
+      "kind": "procedure",
+      "summary": "Return a rebuildable frozen candidate, named inputs and before-and-after evidence on the commissioned work.",
+      "exposure": "available",
+      "bytes": 1297,
+      "sha256": "9dd05c210aed7c20206989887504a1ca24b76d582a2c36eb874e3ec71a3d607d"
+    },
+    {
+      "id": "products/practices/freeze-sealed-reading-and-test.md",
+      "path": "practices/freeze-sealed-reading-and-test.md",
+      "title": "Freeze, Sealed Reading and Test",
+      "kind": "procedure",
+      "summary": "Two independently sealed readings cover the pinned freeze and a calibrated test accounts for unread routes.",
+      "exposure": "available",
+      "bytes": 1431,
+      "sha256": "94dc95f46fdac81e23e39a9c1f85b77151ec072fa947a39f7c29e435c1976540"
+    },
+    {
+      "id": "products/practices/merge-to-live.md",
+      "path": "practices/merge-to-live.md",
+      "title": "Merge to Live",
+      "kind": "procedure",
+      "summary": "Match preconditions, selected bytes and served bytes, and retain evidence for every promotion condition.",
+      "exposure": "available",
+      "bytes": 1213,
+      "sha256": "f3f5c93e13634a59ba22205cf650c67d750c41b539194b1cba116d0e2e441b6f"
+    },
+    {
+      "id": "products/practices/landing-story-and-user-journey.md",
+      "path": "practices/landing-story-and-user-journey.md",
+      "title": "Landing Story and User Journey",
+      "kind": "procedure",
+      "summary": "Verify offers, actual product proof, route destinations and fresh reader checks against pinned sources.",
+      "exposure": "available",
+      "bytes": 2952,
+      "sha256": "7b5cef5d1badad0f7e39361f6efe5e070a3a76abf6a5cf56c4f8cafc8f398890"
+    },
+    {
+      "id": "products/practices/gaps-and-findings-with-owners.md",
+      "path": "practices/gaps-and-findings-with-owners.md",
+      "title": "Gaps and Findings with Owners",
+      "kind": "procedure",
+      "summary": "Every standing finding identifies evidence, an accountable owner and a reproducible resolution check.",
+      "exposure": "available",
+      "bytes": 1152,
+      "sha256": "8d72962b8425c43996b7ca2a17861cb463327a667c8d867769f4b0f7a3aa57ae"
+    },
+    {
+      "id": "products/capability-coverage.json",
+      "path": "capability-coverage.json",
+      "title": "Products Capability Coverage Profile",
+      "kind": "document",
+      "summary": "The editioned rules for scoped capability acceptance and portfolio union.",
+      "exposure": "available",
+      "bytes": 1092,
+      "sha256": "83e2d83298e65effdf76ec8f1e9434cf8e3140dd8dd69587a1a367dd3fc2e831"
+    },
+    {
+      "id": "products/workflow_records.json",
+      "path": "workflow_records.json",
+      "title": "Products Workflow Records",
+      "kind": "workflow-records",
+      "summary": "Typed workflow families, steps, roles, procedures and measurement dimensions. Progress and source-passage acceptance extend existing workflow families.",
+      "exposure": "available",
+      "bytes": 28182,
+      "sha256": "7c807a1de1d70d0f33951f52dd12c928b5e2d263ea62e0dc0aa3bfe3bbc753d3"
+    },
+    {
+      "id": "products/schemas/capability-release-unit.json",
+      "path": "schemas/capability-release-unit.json",
+      "title": "Capability Release Unit",
+      "kind": "schema",
+      "summary": "Closed wire schema for capability-release-unit/1.",
+      "exposure": "available",
+      "bytes": 8707,
+      "sha256": "d4f9bfc91d8497b5a5ece65975b10ae6e06fc5511442799fff90619e043cacdb"
+    },
+    {
+      "id": "products/schemas/capability-release-input.json",
+      "path": "schemas/capability-release-input.json",
+      "title": "Capability Release Input",
+      "kind": "schema",
+      "summary": "Closed wire schema for capability-release-input/1.",
+      "exposure": "available",
+      "bytes": 8821,
+      "sha256": "fd30bda45d53bb3f8a6e0cf6652f13e9b8703d5859cdc33396df120b5b8cf736"
+    },
+    {
+      "id": "products/practices/sensor-discovery-and-orthogonal-basis.md",
+      "path": "practices/sensor-discovery-and-orthogonal-basis.md",
+      "title": "Recursive Sensor Discovery and Orthogonal Product Basis",
+      "kind": "procedure",
+      "summary": "No-Middle-Truncation >12 KB chunking, Corollary 8.1 Nyquist q<=4 governance, flash Mechanism A floor, and Stage-3/5 recursive sensor-discovery binding to profiling.py sensor-discovery.",
+      "exposure": "available",
+      "bytes": 4571,
+      "sha256": "36c579b3f58de1df0e8bf6254fac10b3b68952fef658ac06e7edb694481c212f"
+    },
+    {
+      "id": "products/schemas/products-sensor-binding.json",
+      "path": "schemas/products-sensor-binding.json",
+      "title": "Products Recursive Sensor Discovery Binding",
+      "kind": "schema",
+      "summary": "Closed wire schema for products-sensor-binding/1.",
+      "exposure": "available",
+      "bytes": 3776,
+      "sha256": "1abd7932ff901e9ac30391df7722cdd9874be052db8d31bc457a50e95a8cd0ab"
+    },
+    {
+      "id": "products/practices/continuous-journey-probing-and-cost-profiling.md",
+      "path": "practices/continuous-journey-probing-and-cost-profiling.md",
+      "title": "Continuous Graph-Coupled Journey Probing and Compounding-Cost Profiling",
+      "kind": "procedure",
+      "summary": "Four-stage graph-coupled Product probing loop, focused single-dimension lenses, compounding daily repeated-action cost profiling, and Compass branch-and-rejoin on cross-domain overlap.",
+      "exposure": "available",
+      "bytes": 3703,
+      "sha256": "102c189bcd8c87b3293596284ad26413ee67942fea51b47f52fb6ea420b810bc"
+    },
+    {
+      "id": "products/schemas/products-journey-graph.json",
+      "path": "schemas/products-journey-graph.json",
+      "title": "Products Structural User-Journey Graph and Compounding-Cost Input",
+      "kind": "schema",
+      "summary": "Closed wire schema for products-journey-graph/1.",
+      "exposure": "available",
+      "bytes": 15036,
+      "sha256": "b7e1e15cbbf9a9e877a627037ec4f32fceea727b84d0373dfdd8770a3bdca267"
+    }
+  ]
+}
