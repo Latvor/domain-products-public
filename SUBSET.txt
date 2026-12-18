@@ -21,8 +21,9 @@ Install and test:
 
 The full domain's descriptors are kept as inert reference copies in reference/full-domain/ (see NOTICE.txt there).
 catalogue.json lists the shipped content only, with the byte count and SHA-256 of each file as shipped.
-README.md is the full package's README with a first-read section, and with its mounting and
-sibling-package sections replaced. Other files that omitted code reads are shipped unchanged.
+README.md is the full package's README with a first-read section, its mounting and sibling-package
+sections replaced, and every passage that named something only an omitted module defines removed;
+SUBSET.json lists the removed passages. Other files that omitted code reads are shipped unchanged.
 
 Identity: SUBSET.json lists every other file with its size and SHA-256. The tree id of the exact bytes
 (regular files, mode 100644, no line-ending or attribute filter) is printed by build_subset.py --identify.

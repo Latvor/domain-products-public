@@ -17,8 +17,8 @@ Install and test. Python 3.12 or later; nothing else is needed at run time.
 
 `pyproject.toml` pins the build backend and the test runner. `SUBSET.txt` says what the edition leaves out and
 `SUBSET.json` lists every omitted file with its reason and every shipped file with its size and SHA-256.
-Later sections describe the full package. A function that belongs to an omitted module is not in this tree.
-The descriptors of the full domain are kept as reference copies in `reference/full-domain/`, under names no
+Every README passage that described a function of an omitted module has been removed from this file, and
+`SUBSET.json` lists each removed passage. The descriptors of the full domain are kept as reference copies in `reference/full-domain/`, under names no
 loader looks for; the tests that check them read them there.
 
 ## Practices
@@ -37,139 +37,6 @@ loader looks for; the tests that check them read them there.
 The full package is mounted as a domain through its descriptor and its binding. This edition ships neither
 at the paths a loader reads, so it cannot be mounted or materialized into a store, and the four binding
 ports are not implemented here. That use is available only in the full package.
-
-## Read landing journey stages
-
-After mounting the package, call `read_landing_stages(system, records, route, surface, read_body, read_asset)`
-from the trusted Products runtime. Pass the bounded set of stage and source records, including their
-`evidences` edges. Use the route path and its purpose together. For example, Home is `/` with
-`home`, Demos is `/demos` with `demo`, and Pricing is `/pricing` with `plans`. The company page,
-legal, authentication and in-product stages have their own surface values. Each returned stage has
-all applicable blocking IDs and the verified passage pins. An empty result means no measured stage
-was supplied for that route.
-
-The source custody reader returns the exact occurrence and passage body. The asset custody reader
-returns the exact occurrence, asset bytes and captured frame width and height. Use `None` for an
-unavailable read. The runtime checks the product-build and asset digests and the crop bounds.
-Older landing records are still valid and can be read as records. Route assessments use the expanded
-stage fields and source editions.
-
-## Project proof records
-
-Mount the Products domain and call `project_proof(system, family, source, source_bytes)` from
-`products_proof`. The five families are forecast, receipt, undo, promotion and export. Supply the
-original JSON bytes and a source pin with `namespace`, `record_id`, `edition` and `sha256`. For
-a native record, use its ID and decimal revision string. For other record formats, use the writer's
-immutable edition identifier. The projection carries that pin and fingerprints the exact source
-bytes. The caller retains those bytes in the original custody.
-
-New sources supply a `proof` object with the fields they can attest. Its optional
-`previous_fingerprint` links to an explicitly supplied earlier fingerprint. A missing link is
-unknown. Timestamps with offsets are rendered in UTC. Summaries use one sentence, up to 35 words,
-and the Products plain-language rules. Scope accounts for every remaining target. Legacy reads
-recognize an explicit forecast match flag and unambiguous event timestamps. Unknown fields are
-`null`, including approvals and scope when the source lacks them.
-
-Writers call the same function with `writing=True` to receive warning codes alongside the
-projection. A closed forecast with a missing or pending verdict emits
-`closed-forecast-without-verdict`. A receipt with a missing actor emits `receipt-without-actor`.
-Each source owner decides how to persist the projection and surface its warnings.
-
-## Observe edition changes
-
-Use the Managed AI Information and Managed AI ETL Python libraries in the receiving runtime. Call `read_edition(package_dir, occurrence, domain_sha256)` for each consecutive immutable edition. Use the native occurrence, such as a commit, and the domain digest from the selected edition's provenance. Register a `ProductsObserver` for the receiver and consecutive edition pair via the `managed-ai-integrator/1` inbound observer port.
-
-The observer emits one structural delta for changed, added, and removed package members. A byte-identical edition advances the cursor without an event. An unknown predecessor reports a coverage gap. The receiver can call `publish_reconciliation(system, item, anchor_id)` to publish the change and its open obligation in one replay-safe graph batch. Persist the returned cursor after accepting each event. For a predecessor published before workflow pins were added to the catalogue, provide its independently verified `legacy_workflow_sha256` to `read_edition`.
-
-The package contains portable specifications. Product artifacts, identities, launch receipts, and source custody belong to the consuming workspace.
-
-## Receive game builds and source guidance
-
-Use `products_source_evidence` with the receiver's Information and Products runtime. Construct a
-`ReleaseFile` from a source owner's exact scope, release, relative locator and digest. The host
-supplies the expected release, a grant check and a custody reader that returns the observed release
-and exact bytes. An ungranted file is refused before the reader runs.
-
-`extract_game_project` preserves the legacy game directory descriptor. `read_game_build` checks
-the pinned manifest, entry, aggregate digest and every declared build member. Its result covers
-build identity and file membership. Gameplay observations require their own producer and proof.
-
-`qualify_passage` verifies an existing Products source passage and can select a narrower inclusive
-line range. The returned evidence retains the owner, release, occurrence, authority and digest.
-Use `coverage_delta` with the receiver's previous Information view to plan inclusions and explicit
-retirements. The receiver publishes each nonempty delta through its own guarded ChangeSet store.
-The original passage bytes stay with the source owner. Operational landing coverage requires an
-independent served-release pin from the landing owner.
-
-## Resolve product identity editions
-
-A product's names, seller details, display claims, asset digests, capability IDs and approved
-commercial-copy references form one immutable `products-identity-edition`. A separate
-`products-identity-publication` records whether an edition is a candidate, published or withdrawn,
-and which publication it supersedes. Both documents name their source occurrence and the product
-workspace that holds the member bytes. The workspace keeps the branded files, the approved copy and
-the release-specific claims; this package defines only the contract.
-
-Producers call `seal_document(system, kind, document)` from `products_identity` to validate a
-document against the mounted schema and receive its canonical bytes and digest. Consumers call
-`resolve_identity(system, pin, edition_bytes, publication_bytes, publication_sha256, read_member)`
-with the edition they pinned, the current publication head and a custody reader. The reader takes
-the custody scope and a relative locator and returns the exact bytes, or `None` when they are
-unavailable. The resolver refuses the edition with an `IdentityContentError` whose `reason` is one of:
-
-- `stale-edition` when the head publishes a newer edition, and `unpublished-edition` or
-  `withdrawn-edition` when the pinned edition is not currently published;
-- `missing-content` when a member, approved copy or claimed copy node is unavailable;
-- `changed-content` when bytes differ from the edition, publication or member digest;
-- `unproven-claim` when a demonstrated or attributed claim cites no evidence;
-- `noncanonical-content`, `invalid-content`, `product-mismatch` and `unapproved-copy`.
-
-Each display claim in a `products-identity-edition/2` names the served route `path` that prints it,
-one of the edition's `routes`, and a `modality`: `demonstrated` is shown from recorded output,
-`attributed` is reported by a named source and `planned` is specified and not yet available.
-Demonstrated and attributed claims list their `evidence` as exact source occurrences, such as a
-graph record at a revision with its envelope digest or a file at a commit; planned claims cite
-none. A claim on a route the edition does not list, a planned claim with evidence and duplicate
-evidence are `invalid-content`.
-
-Pass the returned release to `identity_projection` and give every surface that same projection, so a
-site and a console render one name, one mark and one set of claims from one edition. The projection
-carries the claim texts, the `routes`, a `claim_registry` of each claim's `path` and `modality`, and
-the `claim_evidence` of every evidenced claim. The registry has the same shape as a site's own
-claim registry, so the site can check its rendered claims against the edition. Approved copy
-uses the `products-approved-copy/1` document: a `copy_id` and a `nodes` object of node texts.
-Commercial terms are referenced by owner, ID, edition and digest; the terms owner verifies them.
-
-`served_claim_drift(projection, served)` compares a projection with what a live origin served. The
-`served` argument maps each route path to the claim ids observed on it and their rendered text. The
-result lists edition routes nobody observed, registered claims a route did not serve, served claim
-ids the edition does not register on that route and served text that differs from approved copy.
-
-[`examples/product-identity`](examples/product-identity/fixtures.json) holds two invented
-Rivetrun by Windrow editions, their publications, custody files and replay cases. The first
-edition agrees with the fixture route observations. The second adds measured claims and
-revises Code page copy. The replay identifies the new claims as unserved and the revised
-copy as changed. Each case specifies its inputs, custody overrides and expected result.
-
-## Resolve observed offers and propositions
-
-Construct `MountedDiscovery` with the selected workspace's `products-workspace-mounts`
-record pin, a loader for the exact pinned record bytes and the capture occurrences.
-The binding declares the role namespaces and points to one `products-portfolio` via
-`mounts-portfolio`. The complete portfolio gives its URL, surface, effective interval
-and product membership. Its `has-product` edges lead to current product editions.
-Those editions point to served routes, permitted endorsements, mark geometry,
-positioning rationale, claim measurements, auth configuration and canvas markup.
-Every edge pins the target revision and native envelope digest in the role's namespace.
-
-Pass the reader as `mounted` to the public, positioning, brand, auth or canvas gate
-or along with the captured markup to `read_landing_stages`. The capture records bind the
-markup and any associated asset or auth hops. Candidate cards, product links and
-propositions use the captured DOM and span-bound interpretations. The receiver
-supplies measured semantic facts with each interpretation. This allows equivalent
-wording to match the same measurement. The gates report `drift` for a disagreement
-with verified authority and `insufficient-evidence` for a coverage or resolution gap.
-Each finding carries the observation, scope and applicable authority pins.
 
 ## Discover the tenant context
 
@@ -208,7 +75,7 @@ fictional tenant's context records.
 
 ## Gate product surfaces for buyer smells
 
-Nine gates read captured markup or a published receipt and return `Smell(code, route, detail)`
+These gates read captured markup or a published receipt and return `Smell(code, route, detail)`
 records in a stable order; an empty result passes. They only parse the text and bytes they are
 given: no fetch, script, process or store. Each needs the capture, the facts it is judged against
 and, where the judgement depends on the tenant, the discovered `context`.
@@ -219,43 +86,6 @@ and, where the judgement depends on the tenant, the discovered `context`.
   shows the saving that `annual_saving` computes from the catalog, as a percent, dollars or months
   free. It also carries both prices for every plan; a hidden alternative or a `data-` value
   counts. A saving the catalog does not support is `annual-discount-mismatch`.
-- `canvas_chrome_smells(online, offline, extensions, context=..., domain="products", route=None)`
-  from `products_canvas_gate` takes a connected and an offline capture of the tenant's canvas, in
-  the markup its canvas record names, and the registered `DomainCanvasExtension` documents. Smells
-  are reported under the canvas record's route unless `route` is given. The intent field floats in
-  the intent float and draws no words of its own. A connected canvas says nothing about its
-  connection. Offline, the canvas is greyscale and shows a retry countdown with a retry control. A
-  `?` control opens the guide, which is not drawn until asked. Zoom is two compact glyph controls
-  in the zoom group. No chrome control repeats another's name or offers a single choice. The
-  tenant's retired chrome copy and retired terms are refused anywhere in the canvas. The named
-  domain registers exactly one `domain-canvas-extension/1` whose object kinds sit in its namespace
-  and each name hover fields.
-- `public_surface_smells(pages, identity, origin=..., context=...)` from `products_surface_gate`
-  takes each public route's markup and the `identity` of an `identity_projection`. The identity
-  names one of the tenant's living products, or the surfaces are `product-not-living`. A demo chip
-  must open a published route, an anchor on its page or a control it names. A chip that is off
-  needs a status note beside it. The title names the product and canonical and `og:url` stay on
-  the origin. A product route is not linked on the maker's host, and a host carrying the product
-  name is the origin. Copy says the product is by its maker. The tenant's retired product names,
-  retired terms, internal vocabulary and internal record ids are refused in reader copy; pass
-  `evidence_routes` for receipt pages that cite records. A sample or availability note is said once
-  where it applies: a short note three times on one page, or a sentence twice, is
-  `repeated-disclaimer`. One link label that opens different places is `ambiguous-link-label`.
-  Pass `not_found=(route, markup)` for the error template: it carries `noindex`, and if it
-  promises every page it links every published route. Pass `parent_pages` captured from the
-  maker's site: one of them links to the product origin.
-- `brand_mark_smells(pages, assets, context=..., product=...)` from `products_brand_gate` takes
-  each public route's markup and the exact bytes of the SVG assets those routes reference, keyed
-  by URL path. Every route draws the living mark the product's record names, inline or through a
-  referenced asset, and its favicon link resolves to an SVG that draws the same mark. Marks are
-  recognised by geometry: `marks_drawn(svg, context)` compares normalised path data with each
-  living mark's paths. The tenant's retired marks are refused on pages and in assets by their
-  element ids, a reference to those ids, digests of their geometry or their names, and retired
-  product names are refused in copy and in asset titles.
-- `positioning_smells(pages, context=..., positioned_routes=("/",))` from
-  `products_positioning_gate` refuses copy, accessible names, titles or descriptions that match one
-  of the tenant's refused framings or retired positioning lines. Each positioned route shows every
-  facet of every one of the tenant's positioning pillars.
 - `tunnel_receipt_smells(receipt, customers=(), allowed_hosts=(), route="receipt")` from
   `products_receipt_gate` checks a `narrow-tunnel-receipt/1` document: work through one shared
   delivery surface in a fixed, offset-qualified `window`. Throughput gives `commits` and
@@ -268,21 +98,6 @@ and, where the judgement depends on the tenant, the discovered `context`.
   field (counts are fine), no source code or source-file locator, no contact address and no link
   off `allowed_hosts`; these are the `receipt-*` smells. Read customer names from the tenant
   registry at run time; never keep them in configuration.
-- `auth_surface_smells(pages, origin=..., context=..., product=..., enabled_providers=None,
-  hops=None, provider_hosts=(), developer_routes=(), inline_sign_in=True)` from
-  `products_auth_gate` checks every user-facing sign-in, sign-up and trial surface: the signed-out
-  landing, the signed-in product and its inline sign-in modal. A surface names no retired or
-  rejected product name and carries no brand of the tenant's identity platforms in copy, titles or
-  asset paths, nor their leftover login chrome. It offers only the providers the product's record
-  enables (or the measured `enabled_providers`), however a provider is offered: a "Sign in with"
-  phrase, a `data-provider`, a provider path such as `/auth/<slug>` for a slug the tenant's auth
-  profile or the enabled providers name, or a `provider=` query. Email, password and passkey are
-  the product's own methods. No visible field on a primary sign-in screen asks for a session
-  token, API key, bearer or access token, JWT or session id; `developer_routes` are exempt. Every
-  form, frame, sign-in control and observed hop stays on `origin`, except the authorization hosts
-  of enabled providers in `provider_hosts`, and each chain in `hops` lands back on the origin. With
-  `inline_sign_in`, a sign-in, sign-up or trial control outside the modal opens a `dialog` on the
-  page, by `aria-controls`, `aria-haspopup="dialog"` or a fragment link, instead of navigating.
 - `workshop_scale_smells(overview, guided=None, context=..., route=None, min_workspaces=2)` from
   `products_workshop_gate` reads the tenant's canvas at rest and after one intent-bar question, in
   the markup its canvas record names. The canvas root's `data-zoom` names the semantic zoom level
@@ -453,46 +268,13 @@ the shared `profiling.py sensor-discovery` engine (`plan-delta`, `nyquist-gate`,
 prompt), solo `flash_lite` attestation, middle truncation on artifacts exceeding `12,288` bytes,
 over-Nyquist `q > 4` quantization, and sensor banks missing an open `C_fidelity` residual channel.
 
-## Continuous graph-coupled journey probing and compounding-cost profiling
-
-Product design runs through a four-stage graph-coupled probing loop (`workflow_records.json` family
-`fam-continuous-journey-probing` and [Continuous Graph-Coupled Journey Probing and Compounding-Cost Profiling](practices/continuous-journey-probing-and-cost-profiling.md)):
-`ingest-journey-graph -> probe-and-enrich -> predict-and-recompose -> validate-and-settle`.
-Focused single-dimension lenses (`onboarding-activation`, `journey-continuity-recovery`,
-`sibling-flow-symmetry`, `cognitive-optical-load`, `copy-claim-honesty`, `compounding-action-cost`)
-probe ambiguities incrementally and trigger Compass branch-and-rejoin only on cross-axis or
-sibling-domain (`Product`, `Writing`, `Presentation`, `Code`) overlaps.
-
-Use [`products_journey_profiler.py`](products_journey_profiler.py) and
-[`schemas/products-journey-graph.json`](schemas/products-journey-graph.json) (`products-journey-graph/1`)
-to enforce a calibrated `tier2_calibrated_scout` (for example `gpt-6.2-sol` at `low` effort or
-`terra` at `medium` effort) Mechanism A 3-Way Triad `(C_journey, C_graph, C_fidelity)`, compute
-end-to-end journey cost and cross-surface hops (`web <-> CLI <-> dashboard <-> IDE/PR`), rank
-high-frequency compounding daily action costs (`f_daily * cost_step`), and detect dead ends,
-missing recovery paths, sibling-flow asymmetries, and unverified `Product <-> Code` contract seams.
-
 ## Delivery wins in capture exports
-
-The [capture qualifier](products_capture_qualification.py) takes the landing and product
-folders as byte mappings. Supply a `DeliveryProof` with the mounted Products schema, the
-trusted workspace and publication keys, and the closed set of original proof documents keyed
-by their SHA-256 digests. The command-line entry accepts the same inputs through
-`--workspace`, `--publication`, `--proof-domain`, `--proof-domain-sha256`, and a
-repeatable `--delivery-proof` file argument.
 
 A `delivery-win/1` pulse identifies the event with `id` and `kind`. Its `anchor` gives
 the `view` and `mark_id`, and its `measure.kind` selects `ratio`, `delta`, or
 `checks`. The pulse also carries `source`, `claim_kind`, `baseline`, `headline`,
 `chip`, and `summary_for_people`. The source pin contains `namespace`, `record_id`,
 `edition`, and `sha256`. A positive numeric edition is canonicalized to decimal text.
-
-The issuer binds the receipt's `source_identity` to the first three pin fields. Its
-`delivery_event` object copies the event key, kind, workspace, publication, source kind,
-anchor, measure, claim kind, baseline and public copy. It includes the verification window
-and capability key where applicable. The [event binding function](products_delivery_evidence.py)
-defines the exact field names and values. A landed delivery adds a typed `moment` with a
-passed verification source and completed check counts. The verification window matches the
-event window, which comes from the ratio measure or the pulse's own `window`.
 
 The report gives each pulse's findings and disposition. Delivered pulses can back the wins
 overlay, and qualified forecasts can back the anticipation overlay. Either can back the wins

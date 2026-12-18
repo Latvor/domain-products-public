@@ -3,7 +3,7 @@
   "id": "products-catalogue",
   "version": "1.17.0",
   "title": "Product Vision, Evidence, and Delivery",
-  "summary": "Practices for product direction, delivery, source-bound progress, route-scoped landing journeys, portable product identity, a tenant context discovered from mounted domains, and tenant-agnostic buyer-smell, brand-mark, positioning, evidence-receipt, auth-honesty, workshop-scale and signed-out canvas qualification gates, and landing-competence validators for claim wording, first-result exercises and truthful goal affordances, and product-capture fidelity, guided-tour overlay and candidate-versus-promoted design-metric qualifiers.",
+  "summary": "Standalone edition of the Products package: practices, schemas, checks and validators that need no sibling package. It is not a mountable domain; see README.md.",
   "source_root": ".",
   "sources": [
     {
@@ -11,10 +11,10 @@
       "path": "README.md",
       "title": "Product Vision, Evidence, and Delivery",
       "kind": "document",
-      "summary": "Generalized practices for product direction, frozen builds, independent review, live promotion, landing journeys, and owned findings. The signed-out canvas gate documents viewport-mislabeled, capture-pair-unjoined, queries-not-simultaneous, capture-malformed, intent-answer-overwritten, oracle-disagrees and capture-format-outdated.",
+      "summary": "Generalized practices for product direction, frozen builds, independent review, live promotion, landing journeys, and owned findings.",
       "exposure": "available",
-      "bytes": 41115,
-      "sha256": "f6491420a69ad0798d57e9894118e2a0ae0c6dc23bea6c9bae711901c1cf18cb"
+      "bytes": 23700,
+      "sha256": "6d9ae45df1aa9d728aa7c5ddc0dc0909606c328109cb208a052fb98dffc95693"
     },
     {
       "id": "products/practices/product-vision-and-direction.md",
